@@ -1,1175 +1,1175 @@
-2026-12-06 10:45:26,377 - INFO - 开始过滤源URL和匹配模板
-2026-12-06 10:45:26,377 - INFO - 开始过滤源URL
-2026-12-06 10:45:26,377 - INFO - 开始解析模板文件: litedemo.txt
-2026-12-06 10:45:26,377 - INFO - 模板文件解析完成: litedemo.txt
-2026-12-06 10:45:26,377 - INFO - 开始解析修正文件: correction.txt
-2026-12-06 10:45:26,378 - INFO - 修正文件解析完成: correction.txt
-2026-12-06 10:45:26,378 - INFO - 开始获取频道: https://iptv.catvod.com/tv.m3u
-2026-12-06 10:45:26,489 - ERROR - url: https://iptv.catvod.com/tv.m3u 爬取失败❌, Error: 403 Client Error: Forbidden for url: https://iptv.catvod.com/tv.m3u
-2026-12-06 10:45:26,490 - INFO - 开始获取频道: https://raw.githubusercontent.com/develop202/migu_video/refs/heads/main/interface.txt
-2026-12-06 10:45:26,597 - INFO - url: https://raw.githubusercontent.com/develop202/migu_video/refs/heads/main/interface.txt 获取成功，判断为txt格式
-2026-12-06 10:45:26,598 - INFO - 开始获取频道: https://raw.githubusercontent.com/redrainl/iptv/main/speedtest/zubo_fofa.txt
-2026-12-06 10:45:26,716 - ERROR - url: https://raw.githubusercontent.com/redrainl/iptv/main/speedtest/zubo_fofa.txt 爬取失败❌, Error: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/redrainl/iptv/main/speedtest/zubo_fofa.txt
-2026-12-06 10:45:26,717 - INFO - 开始获取频道: https://raw.githubusercontent.com/pxiptv/live/main/iptv.txt
-2026-12-06 10:45:26,817 - INFO - url: https://raw.githubusercontent.com/pxiptv/live/main/iptv.txt 获取成功，判断为txt格式
-2026-12-06 10:45:26,820 - INFO - url: https://raw.githubusercontent.com/pxiptv/live/main/iptv.txt 爬取成功✅，包含频道分类: 🇨🇳央视频道🇨🇳, 🛰️卫视频道🛰️, 🇭🇰港澳台🇭🇰, 🏆咪咕体育🏆, 🥝精品频道🥝, 🤩3D频道🤩
-2026-12-06 10:45:26,821 - INFO - 开始获取频道: http://tv.850930.xyz/gather.m3u
-2026-12-06 10:45:27,840 - INFO - url: http://tv.850930.xyz/gather.m3u 获取成功，判断为m3u格式
-2026-12-06 10:45:27,843 - INFO - url: http://tv.850930.xyz/gather.m3u 爬取成功✅，包含频道分类: •温馨「提示」, •4K「IPV4」, •咪咕「TV」, •咪咕「足球」, •咪咕「NBA」, •咪咕「体育」, •港澳「限制」, •台湾「限制」, •广东「特产」, •特色「混搭」, •游戏「赛事」, •影视「轮播」, •广播「壹」, •广播「贰」, •韩国「KO」, •日本「JP」, --------------------------, •myTV「请到GitHub获取」, ---------------------------
-2026-12-06 10:45:27,844 - INFO - 开始获取频道: https://raw.githubusercontent.com/wwb521/live/main/tv.m3u
-2026-12-06 10:45:27,890 - INFO - url: https://raw.githubusercontent.com/wwb521/live/main/tv.m3u 获取成功，判断为m3u格式
-2026-12-06 10:45:27,891 - INFO - url: https://raw.githubusercontent.com/wwb521/live/main/tv.m3u 爬取成功✅，包含频道分类: 央视频道, 卫视频道
-2026-12-06 10:45:27,892 - INFO - 开始匹配频道
-2026-12-06 10:45:27,909 - INFO - 频道匹配完成
-2026-12-06 10:45:27,909 - INFO - 源URL过滤完成
-2026-12-06 10:45:27,909 - INFO - 过滤源URL和匹配模板完成
-2026-12-06 10:45:27,909 - INFO - 开始更新M3U和TXT文件
-2026-12-06 10:45:27,909 - INFO - 开始更新频道URL到M3U文件
-2026-12-06 10:45:27,910 - INFO - 开始检查URL
-2026-12-06 10:45:28,128 - INFO - URL在黑名单中: CCTV1, https://migu.188766.xyz/?migutoken=50b17da85782ad968983c2746a3ecf59&id=CCTV1&type=yy
-2026-12-06 10:45:28,129 - INFO - URL在黑名单中: CCTV1, https://migu.188766.xyz/?migutoken=058116fbb26e8951fe2155c9a751d905&id=CCTV1&type=yy
-2026-12-06 10:45:28,129 - INFO - URL在黑名单中: CCTV1, http://tvbox6.icu/tv/migu.php?id=cctv1
-2026-12-06 10:45:28,129 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:45:28,184 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:45:28,291 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:45:28,331 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:45:28,408 - INFO - URL检查完成
-2026-12-06 10:45:28,422 - INFO - 开始检查URL
-2026-12-06 10:45:28,631 - INFO - URL在黑名单中: CCTV2, https://migu.188766.xyz/?migutoken=7841b8adc4bcfdcca35794067f014d25&id=CCTV2&type=yy
-2026-12-06 10:45:28,631 - INFO - URL在黑名单中: CCTV2, https://migu.188766.xyz/?migutoken=579981f6c852e250e5d5ff746e20c1da&id=CCTV2&type=yy
-2026-12-06 10:45:28,631 - INFO - URL在黑名单中: CCTV2, http://43.251.226.89:8080/play/2.m3u8
-2026-12-06 10:45:28,631 - INFO - URL在白名单中: CCTV2, http://112.27.235.94:8000/hls/2/index.m3u8
-2026-12-06 10:45:28,631 - INFO - URL在黑名单中: CCTV2, http://tvbox6.icu/tv/migu.php?id=cctv2
-2026-12-06 10:45:28,631 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:45:28,682 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:45:28,789 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:45:28,830 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:45:28,904 - INFO - URL检查完成
-2026-12-06 10:45:28,919 - INFO - 开始检查URL
-2026-12-06 10:45:29,130 - INFO - URL在黑名单中: CCTV3, https://migu.188766.xyz/?migutoken=c6891ddd9767e0c9f9b0f9a3aaf90c8b&id=CCTV3&type=yy
-2026-12-06 10:45:29,130 - INFO - URL在白名单中: CCTV3, http://183.215.134.239:19901/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0
-2026-12-06 10:45:29,130 - INFO - URL在白名单中: CCTV3, http://39.152.103.17:8089/tsfile/live/1002_1.m3u8
-2026-12-06 10:45:29,130 - INFO - URL在白名单中: CCTV3, http://222.169.85.8:9901/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0
-2026-12-06 10:45:29,130 - INFO - URL在黑名单中: CCTV3, http://tvbox6.icu/tv/migu.php?id=cctv3
-2026-12-06 10:45:29,130 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:45:29,183 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:45:29,290 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:45:29,330 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:45:29,404 - INFO - URL检查完成
-2026-12-06 10:45:29,420 - INFO - 开始检查URL
-2026-12-06 10:45:29,632 - INFO - URL在黑名单中: CCTV4, https://migu.188766.xyz/?migutoken=e6a7be05ac76970c85926ce47a4d9c16&id=CCTV4&type=yy
-2026-12-06 10:45:29,632 - INFO - URL在黑名单中: CCTV4, https://migu.188766.xyz/?migutoken=c228696a8c2f743d3ef216f344a98977&id=CCTV4&type=yy
-2026-12-06 10:45:29,632 - INFO - URL在黑名单中: CCTV4, http://tvbox6.icu/tv/migu.php?id=cctv4
-2026-12-06 10:45:29,632 - INFO - URL在黑名单中: CCTV4, http://tvbox6.icu/tv/migu.php?id=cctv4o
-2026-12-06 10:45:29,632 - INFO - URL在黑名单中: CCTV4, http://tvbox6.icu/tv/migu.php?id=cctv4a
-2026-12-06 10:45:29,632 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:45:29,685 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:45:29,791 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:45:29,832 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:45:29,905 - INFO - URL检查完成
-2026-12-06 10:45:29,922 - INFO - 开始检查URL
-2026-12-06 10:45:30,135 - INFO - URL在黑名单中: CCTV5, https://migu.188766.xyz/?migutoken=8c596235c383b8d21a8db06fa3a6341f&id=CCTV5&type=yy
-2026-12-06 10:45:30,136 - INFO - URL在黑名单中: CCTV5, https://migu.188766.xyz/?migutoken=27cb71aa8c5613fa445122fc0f66fa66&id=CCTV5&type=yy
-2026-12-06 10:45:30,136 - INFO - URL在白名单中: CCTV5, http://43.251.226.89:8080/play/5.m3u8
-2026-12-06 10:45:30,136 - INFO - URL在黑名单中: CCTV5, http://tvbox6.icu/tv/migu.php?id=cctv5
-2026-12-06 10:45:30,136 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:45:30,188 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:45:30,296 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:45:30,336 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:45:30,408 - INFO - URL检查完成
-2026-12-06 10:45:30,424 - INFO - 开始检查URL
-2026-12-06 10:45:30,651 - INFO - URL在黑名单中: CCTV5+, https://migu.188766.xyz/?migutoken=c079a5251fc80c1d24fc1dcc7fd22857&id=CCTV5p&type=yy
-2026-12-06 10:45:30,652 - INFO - URL在黑名单中: CCTV5+, https://migu.188766.xyz/?migutoken=d2cd1916deb6f266df065efa10cb9dc4&id=CCTV5p&type=yy
-2026-12-06 10:45:30,652 - INFO - URL在白名单中: CCTV5+, http://112.27.235.94:8000/hls/6/index.m3u8
-2026-12-06 10:45:30,652 - INFO - URL在黑名单中: CCTV5+, http://43.251.226.89:8080/play/6.m3u8
-2026-12-06 10:45:30,652 - INFO - URL在白名单中: CCTV5+, http://120.76.248.139/live/bfgd/4200000246.m3u8
-2026-12-06 10:45:30,652 - INFO - URL在黑名单中: CCTV5+, http://tvbox6.icu/tv/migu.php?id=cctv5p
-2026-12-06 10:45:30,652 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:45:30,704 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:45:30,808 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:45:30,848 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:45:30,922 - INFO - URL检查完成
-2026-12-06 10:45:30,938 - INFO - 开始检查URL
-2026-12-06 10:45:31,150 - INFO - URL在黑名单中: CCTV6, https://migu.188766.xyz/?migutoken=095457749dc05a731a395617ab04949c&id=CCTV6&type=yy
-2026-12-06 10:45:31,150 - INFO - URL在黑名单中: CCTV6, http://43.251.226.89:8080/play/7.m3u8
-2026-12-06 10:45:31,150 - INFO - URL在黑名单中: CCTV6, http://tvbox6.icu/tv/migu.php?id=cctv6
-2026-12-06 10:45:31,150 - INFO - URL在白名单中: CCTV6, http://112.27.235.94:8000/hls/7/index.m3u8
-2026-12-06 10:45:31,150 - INFO - URL在黑名单中: CCTV6, http://xxwx.yoesun.com/xxw/1905电影网.php?id=cctv6
-2026-12-06 10:45:31,150 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:45:31,204 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:45:31,308 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:45:31,349 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:45:31,422 - INFO - URL检查完成
-2026-12-06 10:45:31,437 - INFO - 开始检查URL
-2026-12-06 10:45:31,649 - INFO - URL在黑名单中: CCTV7, https://migu.188766.xyz/?migutoken=5d5172943342247b1cb222a9ac5fc466&id=CCTV7&type=yy
-2026-12-06 10:45:31,649 - INFO - URL在白名单中: CCTV7, http://43.251.226.89:8080/play/8.m3u8
-2026-12-06 10:45:31,649 - INFO - URL在黑名单中: CCTV7, http://tvbox6.icu/tv/migu.php?id=cctv7
-2026-12-06 10:45:31,649 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:45:31,700 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:45:31,806 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:45:31,847 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:45:31,920 - INFO - URL检查完成
-2026-12-06 10:45:31,936 - INFO - 开始检查URL
-2026-12-06 10:45:32,147 - INFO - URL在黑名单中: CCTV8, https://migu.188766.xyz/?migutoken=bf7c0c509e507d01741102d404b99746&id=CCTV8&type=yy
-2026-12-06 10:45:32,148 - INFO - URL在黑名单中: CCTV8, https://migu.188766.xyz/?migutoken=8a0286a4ddfe3a0094414176b502c024&id=CCTV8&type=yy
-2026-12-06 10:45:32,148 - INFO - URL在白名单中: CCTV8, http://183.215.134.239:19901/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0
-2026-12-06 10:45:32,148 - INFO - URL在白名单中: CCTV8, http://124.165.251.82:85/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0
-2026-12-06 10:45:32,148 - INFO - URL在黑名单中: CCTV8, http://tvbox6.icu/tv/migu.php?id=cctv8
-2026-12-06 10:45:32,148 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:45:32,202 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:45:32,309 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:45:32,348 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:45:32,423 - INFO - URL检查完成
-2026-12-06 10:45:32,440 - INFO - 开始检查URL
-2026-12-06 10:45:32,648 - INFO - URL在黑名单中: CCTV9, https://migu.188766.xyz/?migutoken=e25de42a224e642a3594b1e93cf3ed1b&id=CCTV9&type=yy
-2026-12-06 10:45:32,648 - INFO - URL在黑名单中: CCTV9, https://migu.188766.xyz/?migutoken=9152adb8c108dfd57350f0155411384d&id=CCTV9&type=yy
-2026-12-06 10:45:32,648 - INFO - URL在黑名单中: CCTV9, http://tvbox6.icu/tv/migu.php?id=cctv9
-2026-12-06 10:45:32,648 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:45:32,701 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:45:32,804 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:45:32,844 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:45:32,917 - INFO - URL检查完成
-2026-12-06 10:45:32,933 - INFO - 开始检查URL
-2026-12-06 10:45:33,145 - INFO - URL在黑名单中: CCTV10, https://migu.188766.xyz/?migutoken=8b89795de1cc74318bf5c6293a4d6fa0&id=CCTV10&type=yy
-2026-12-06 10:45:33,145 - INFO - URL在黑名单中: CCTV10, https://migu.188766.xyz/?migutoken=a6ea9919efff70e8b58dbf6352764b65&id=CCTV10&type=yy
-2026-12-06 10:45:33,145 - INFO - URL在黑名单中: CCTV10, http://43.251.226.89:8080/play/11.m3u8
-2026-12-06 10:45:33,145 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:45:33,197 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:45:33,302 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:45:33,343 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:45:33,416 - INFO - URL检查完成
-2026-12-06 10:45:33,433 - INFO - 开始检查URL
-2026-12-06 10:45:33,644 - INFO - URL在黑名单中: CCTV11, https://migu.188766.xyz/?migutoken=928b715caf282de3d57af8064343951d&id=CCTV11&type=yy
-2026-12-06 10:45:33,644 - INFO - URL在黑名单中: CCTV11, http://tvbox6.icu/tv/migu.php?id=cctv11
-2026-12-06 10:45:33,644 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:45:33,696 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:45:33,802 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:45:33,842 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:45:33,915 - INFO - URL检查完成
-2026-12-06 10:45:33,931 - INFO - 开始检查URL
-2026-12-06 10:45:34,149 - INFO - URL在黑名单中: CCTV12, https://migu.188766.xyz/?migutoken=ed40b34faedf6d9fa8120a05c837f693&id=CCTV12&type=yy
-2026-12-06 10:45:34,149 - INFO - URL在白名单中: CCTV12, http://124.165.251.82:85/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0
-2026-12-06 10:45:34,150 - INFO - URL在黑名单中: CCTV12, http://tvbox6.icu/tv/migu.php?id=cctv12
-2026-12-06 10:45:34,150 - INFO - URL在白名单中: CCTV12, http://112.27.235.94:8000/hls/13/index.m3u8
-2026-12-06 10:45:34,150 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:45:34,206 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:45:34,310 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:45:34,350 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:45:34,424 - INFO - URL检查完成
-2026-12-06 10:45:34,442 - INFO - 开始检查URL
-2026-12-06 10:45:34,654 - INFO - URL在黑名单中: CCTV13, https://migu.188766.xyz/?migutoken=f2da258e6735fdb1f0c223b11149efa1&id=CCTV13&type=yy
-2026-12-06 10:45:34,654 - INFO - URL在黑名单中: CCTV13, https://migu.188766.xyz/?migutoken=18533d4d908fc58c106315210042a966&id=CCTV13&type=yy
-2026-12-06 10:45:34,655 - INFO - URL在白名单中: CCTV13, https://event.pull.hebtv.com/jishi/cp1.m3u8
-2026-12-06 10:45:34,655 - INFO - URL在白名单中: CCTV13, http://ali-m-l.cztv.com/channels/lantian/channel21/1080p.m3u8
-2026-12-06 10:45:34,655 - INFO - URL在黑名单中: CCTV13, http://tvbox6.icu/tv/migu.php?id=cctv13
-2026-12-06 10:45:34,655 - INFO - URL在黑名单中: CCTV13, https://t.freetv.fun/live/cctv13-21.m3u8
-2026-12-06 10:45:34,655 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:45:34,707 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:45:34,811 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:45:34,851 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:45:34,925 - INFO - URL检查完成
-2026-12-06 10:45:34,941 - INFO - 开始检查URL
-2026-12-06 10:45:35,153 - INFO - URL在黑名单中: CCTV14, https://migu.188766.xyz/?migutoken=fad1feedb99d17fc8ec110df724186d3&id=CCTV14&type=yy
-2026-12-06 10:45:35,153 - INFO - URL在黑名单中: CCTV14, https://migu.188766.xyz/?migutoken=feb129122007256f7d5c543638f3c2bb&id=CCTV14&type=yy
-2026-12-06 10:45:35,153 - INFO - URL在白名单中: CCTV14, https://event.pull.hebtv.com/jishi/cp2.m3u8
-2026-12-06 10:45:35,153 - INFO - URL在黑名单中: CCTV14, http://tvbox6.icu/tv/migu.php?id=cctv14
-2026-12-06 10:45:35,153 - INFO - URL在黑名单中: CCTV14, http://43.251.226.89:8080/play/15.m3u8
-2026-12-06 10:45:35,153 - INFO - URL在白名单中: CCTV14, http://112.27.235.94:8000/hls/15/index.m3u8
-2026-12-06 10:45:35,153 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:45:35,210 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:45:35,315 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:45:35,357 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:45:35,431 - INFO - URL检查完成
-2026-12-06 10:45:35,446 - INFO - 开始检查URL
-2026-12-06 10:45:35,659 - INFO - URL在黑名单中: CCTV15, https://migu.188766.xyz/?migutoken=0d9a225defe44aff2149561898573a77&id=CCTV15&type=yy
-2026-12-06 10:45:35,659 - INFO - URL在黑名单中: CCTV15, http://43.251.226.89:8080/play/16.m3u8
-2026-12-06 10:45:35,659 - INFO - URL在黑名单中: CCTV15, http://tvbox6.icu/tv/migu.php?id=cctv15
-2026-12-06 10:45:35,659 - INFO - URL在白名单中: CCTV15, http://120.76.248.139/live/bfgd/4200000133.m3u8
-2026-12-06 10:45:35,659 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:45:35,711 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:45:35,820 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:45:35,860 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:45:35,933 - INFO - URL检查完成
-2026-12-06 10:45:35,949 - INFO - 开始检查URL
-2026-12-06 10:45:36,163 - INFO - URL在白名单中: CCTV16, http://39.152.103.17:8089/tsfile/live/1015_1.m3u8
-2026-12-06 10:45:36,163 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:45:36,215 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:45:36,323 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:45:36,362 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:45:36,435 - INFO - URL检查完成
-2026-12-06 10:45:36,451 - INFO - 开始检查URL
-2026-12-06 10:45:36,664 - INFO - URL在黑名单中: CCTV17, https://migu.188766.xyz/?migutoken=2f35c22bcc0bf8ec4d5df35fda777766&id=CCTV17&type=yy
-2026-12-06 10:45:36,665 - INFO - URL在黑名单中: CCTV17, https://migu.188766.xyz/?migutoken=2d1bdb0dad80b47e7c90052c3df56b35&id=CCTV17&type=yy
-2026-12-06 10:45:36,665 - INFO - URL在黑名单中: CCTV17, http://tvbox6.icu/tv/migu.php?id=cctv17
-2026-12-06 10:45:36,665 - INFO - URL在白名单中: CCTV17, http://120.76.248.139/live/bfgd/4200000204.m3u8
-2026-12-06 10:45:36,665 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:45:36,719 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:45:36,825 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:45:36,865 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:45:36,939 - INFO - URL检查完成
-2026-12-06 10:45:36,954 - INFO - 开始检查URL
-2026-12-06 10:45:37,169 - INFO - URL在黑名单中: CCTV-1综合, https://tv.iill.top/migu/cctv1
-2026-12-06 10:45:37,169 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:45:37,223 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:45:37,328 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:45:37,368 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:45:37,441 - INFO - URL检查完成
-2026-12-06 10:45:37,457 - INFO - 开始检查URL
-2026-12-06 10:45:37,670 - INFO - URL在黑名单中: CCTV-2财经, https://tv.iill.top/migu/cctv2
-2026-12-06 10:45:37,670 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:45:37,723 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:45:37,828 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:45:37,868 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:45:37,942 - INFO - URL检查完成
-2026-12-06 10:45:37,958 - INFO - 开始检查URL
-2026-12-06 10:45:38,174 - INFO - URL在白名单中: CCTV-3综艺, https://tv.iill.top/migu/cctv3
-2026-12-06 10:45:38,174 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:45:38,225 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:45:38,332 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:45:38,373 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:45:38,446 - INFO - URL检查完成
-2026-12-06 10:45:38,462 - INFO - 开始检查URL
-2026-12-06 10:45:38,674 - INFO - URL在白名单中: CCTV-4中文国际, https://tv.iill.top/migu/cctv4
-2026-12-06 10:45:38,674 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:45:38,726 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:45:38,833 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:45:38,873 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:45:38,946 - INFO - URL检查完成
-2026-12-06 10:45:38,962 - INFO - 开始检查URL
-2026-12-06 10:45:39,175 - INFO - URL在黑名单中: CCTV-5体育, https://tv.iill.top/migu/cctv5
-2026-12-06 10:45:39,175 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:45:39,228 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:45:39,335 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:45:39,374 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:45:39,448 - INFO - URL检查完成
-2026-12-06 10:45:39,463 - INFO - 开始检查URL
-2026-12-06 10:45:39,677 - INFO - URL在黑名单中: CCTV-5+体育赛事, https://tv.iill.top/migu/cctv5p
-2026-12-06 10:45:39,677 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:45:39,730 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:45:39,834 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:45:39,873 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:45:39,947 - INFO - URL检查完成
-2026-12-06 10:45:39,963 - INFO - 开始检查URL
-2026-12-06 10:45:40,175 - INFO - URL在黑名单中: CCTV-6电影, https://tv.iill.top/migu/cctv6
-2026-12-06 10:45:40,176 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:45:40,228 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:45:40,333 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:45:40,374 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:45:40,447 - INFO - URL检查完成
-2026-12-06 10:45:40,463 - INFO - 开始检查URL
-2026-12-06 10:45:40,678 - INFO - URL在白名单中: CCTV-7国防军事, https://tv.iill.top/migu/cctv7
-2026-12-06 10:45:40,678 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:45:40,730 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:45:40,835 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:45:40,876 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:45:40,949 - INFO - URL检查完成
-2026-12-06 10:45:40,965 - INFO - 开始检查URL
-2026-12-06 10:45:41,178 - INFO - URL在白名单中: CCTV-8电视剧, https://tv.iill.top/migu/cctv8
-2026-12-06 10:45:41,178 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:45:41,233 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:45:41,341 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:45:41,381 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:45:41,454 - INFO - URL检查完成
-2026-12-06 10:45:41,470 - INFO - 开始检查URL
-2026-12-06 10:45:41,683 - INFO - URL在白名单中: CCTV-9纪录, https://tv.iill.top/migu/cctv9
-2026-12-06 10:45:41,683 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:45:41,735 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:45:41,844 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:45:41,883 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:45:41,955 - INFO - URL检查完成
-2026-12-06 10:45:41,972 - INFO - 开始检查URL
-2026-12-06 10:45:42,188 - INFO - URL在白名单中: CCTV-10科教, https://tv.iill.top/migu/cctv10
-2026-12-06 10:45:42,188 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:45:42,241 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:45:42,348 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:45:42,389 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:45:42,462 - INFO - URL检查完成
-2026-12-06 10:45:42,479 - INFO - 开始检查URL
-2026-12-06 10:45:42,692 - INFO - URL在黑名单中: CCTV-11戏曲, https://tv.iill.top/migu/cctv11
-2026-12-06 10:45:42,693 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:45:42,747 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:45:42,853 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:45:42,893 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:45:42,966 - INFO - URL检查完成
-2026-12-06 10:45:42,983 - INFO - 开始检查URL
-2026-12-06 10:45:43,197 - INFO - URL在白名单中: CCTV-12社会与法, https://tv.iill.top/migu/cctv12
-2026-12-06 10:45:43,197 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:45:43,252 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:45:43,357 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:45:43,397 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:45:43,471 - INFO - URL检查完成
-2026-12-06 10:45:43,487 - INFO - 开始检查URL
-2026-12-06 10:45:43,700 - INFO - URL在白名单中: CCTV-13新闻, https://tv.iill.top/migu/cctv13
-2026-12-06 10:45:43,700 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:45:43,754 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:45:43,864 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:45:43,904 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:45:43,978 - INFO - URL检查完成
-2026-12-06 10:45:43,994 - INFO - 开始检查URL
-2026-12-06 10:45:44,207 - INFO - URL在黑名单中: CCTV-14少儿, https://tv.iill.top/migu/cctv14
-2026-12-06 10:45:44,207 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:45:44,260 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:45:44,364 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:45:44,405 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:45:44,480 - INFO - URL检查完成
-2026-12-06 10:45:44,496 - INFO - 开始检查URL
-2026-12-06 10:45:44,709 - INFO - URL在黑名单中: CCTV-15音乐, https://tv.iill.top/migu/cctv15
-2026-12-06 10:45:44,709 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:45:44,763 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:45:44,868 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:45:44,909 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:45:44,983 - INFO - URL检查完成
-2026-12-06 10:45:44,999 - INFO - 开始检查URL
-2026-12-06 10:45:45,213 - INFO - URL在白名单中: CCTV-17农业农村, https://tv.iill.top/migu/cctv17
-2026-12-06 10:45:45,213 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:45:45,266 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:45:45,372 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:45:45,414 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:45:45,488 - INFO - URL检查完成
-2026-12-06 10:45:45,503 - INFO - 开始检查URL
-2026-12-06 10:45:45,718 - INFO - URL在黑名单中: 湖南卫视, https://migu.188766.xyz/?migutoken=ae73ef66bd109f114cf569d2220a3797&id=hnws&type=sz
-2026-12-06 10:45:45,718 - INFO - URL在黑名单中: 湖南卫视, https://migu.188766.xyz/?migutoken=3ea0edb779e16d47b7c19af71f68b8d6&id=hnws&type=sz
-2026-12-06 10:45:45,718 - INFO - URL在白名单中: 湖南卫视, http://61.163.181.78:85/tsfile/live/1045_1.m3u8?key=txiptv&playlive=1&authid=0
-2026-12-06 10:45:45,718 - INFO - URL在黑名单中: 湖南卫视, http://tvbox6.icu/tv/migu.php?id=hunws
-2026-12-06 10:45:45,719 - INFO - URL在白名单中: 湖南卫视, http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
-2026-12-06 10:45:45,719 - INFO - URL在白名单中: 湖南卫视, http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
-2026-12-06 10:45:45,719 - INFO - URL在白名单中: 湖南卫视, http://183.215.134.239:19901/tsfile/live/0128_1.m3u8?key=txiptv&playlive=1&authid=0
-2026-12-06 10:45:45,719 - INFO - URL在黑名单中: 湖南卫视, https://t.freetv.fun/live/hu-nan-wei-shi-13.m3u8
-2026-12-06 10:45:45,719 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:45:45,771 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:45:45,878 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:45:45,921 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:45:45,994 - INFO - URL检查完成
-2026-12-06 10:45:46,010 - INFO - 开始检查URL
-2026-12-06 10:45:46,225 - INFO - URL在黑名单中: 浙江卫视, https://migu.188766.xyz/?migutoken=59e99918a255463297aa2b79d8c52ff6&id=%E6%B5%99%E6%B1%9F%E5%8D%AB%E8%A7%86&pp=1
-2026-12-06 10:45:46,225 - INFO - URL在白名单中: 浙江卫视, https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8
-2026-12-06 10:45:46,225 - INFO - URL在黑名单中: 浙江卫视, https://migu.188766.xyz/?migutoken=1e4b588eba92db60c24f8d458cf44f79&id=%E6%B5%99%E6%B1%9F%E5%8D%AB%E8%A7%86&pp=1
-2026-12-06 10:45:46,225 - INFO - URL在白名单中: 浙江卫视, http://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8
-2026-12-06 10:45:46,225 - INFO - URL在白名单中: 浙江卫视, http://ali-xwl.cztv.com/live/channel011080Plxw.m3u8
-2026-12-06 10:45:46,225 - INFO - URL在白名单中: 浙江卫视, https://play-qukan.cztv.com/live/1746687519046362.m3u8
-2026-12-06 10:45:46,225 - INFO - URL在白名单中: 浙江卫视, https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8
-2026-12-06 10:45:46,225 - INFO - URL在白名单中: 浙江卫视, https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8?
-2026-12-06 10:45:46,225 - INFO - URL在白名单中: 浙江卫视, http://183.215.134.239:19901/tsfile/live/0124_1.m3u8?key=txiptv&playlive=1&authid=0
-2026-12-06 10:45:46,225 - INFO - URL在白名单中: 浙江卫视, http://ali-m-l.cztv.com:80/channels/lantian/channel001/1080p.m3u8
-2026-12-06 10:45:46,225 - INFO - URL在白名单中: 浙江卫视, http://183.215.134.239:19901/tsfile/live/0124_1.m3u8?key=txiptv&playlive=1&authid=0
-2026-12-06 10:45:46,225 - INFO - URL在白名单中: 浙江卫视, http://ali-m-l.cztv.com/channels/lantian/channel01/1080p.m3u8
-2026-12-06 10:45:46,225 - INFO - URL在白名单中: 浙江卫视, http://ali-m-l.cztv.com/channels/lantian/channel01/1080p.m3u8
-2026-12-06 10:45:46,225 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:45:46,278 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:45:46,386 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:45:46,428 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:45:46,501 - INFO - URL检查完成
-2026-12-06 10:45:46,518 - INFO - 开始检查URL
-2026-12-06 10:45:46,732 - INFO - URL在黑名单中: 东方卫视, https://migu.188766.xyz/?migutoken=ee72e71131bb44ca0cb5afb0de13fed4&id=%E4%B8%9C%E6%96%B9%E5%8D%AB%E8%A7%86&type=yy
-2026-12-06 10:45:46,732 - INFO - URL在黑名单中: 东方卫视, https://migu.188766.xyz/?migutoken=b4f30afa875eb7c3050026c2f5668021&id=%E4%B8%9C%E6%96%B9%E5%8D%AB%E8%A7%86&type=yy
-2026-12-06 10:45:46,732 - INFO - URL在黑名单中: 东方卫视, https://tv.iill.top/migu/dfws
-2026-12-06 10:45:46,732 - INFO - URL在白名单中: 东方卫视, http://bp-resource-dfl.bestv.cn/155/3/video.m3u8
-2026-12-06 10:45:46,732 - INFO - URL在黑名单中: 东方卫视, http://tvbox6.icu/tv/migu.php?id=dfws
-2026-12-06 10:45:46,732 - INFO - URL在白名单中: 东方卫视, http://183.215.134.239:19901/tsfile/live/0107_1.m3u8?key=txiptv&playlive=1&authid=0
-2026-12-06 10:45:46,732 - INFO - URL在白名单中: 东方卫视, http://112.27.235.94:8000/hls/28/index.m3u8
-2026-12-06 10:45:46,732 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:45:46,785 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:45:46,896 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:45:46,936 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:45:47,009 - INFO - URL检查完成
-2026-12-06 10:45:47,024 - INFO - 开始检查URL
-2026-12-06 10:45:47,239 - INFO - URL在白名单中: 北京卫视, http://112.27.235.94:8000/hls/27/index.m3u8
-2026-12-06 10:45:47,239 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:45:47,292 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:45:47,400 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:45:47,441 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:45:47,513 - INFO - URL检查完成
-2026-12-06 10:45:47,529 - INFO - 开始检查URL
-2026-12-06 10:45:47,744 - INFO - URL在黑名单中: 江苏卫视, https://migu.188766.xyz/?migutoken=32b6e40243e3018caba1eece9824470d&id=%E6%B1%9F%E8%8B%8F%E5%8D%AB%E8%A7%86&type=yy
-2026-12-06 10:45:47,744 - INFO - URL在黑名单中: 江苏卫视, https://migu.188766.xyz/?migutoken=23acff0ff0ecaef3d340a1a4e7d9ef67&id=%E6%B1%9F%E8%8B%8F%E5%8D%AB%E8%A7%86&type=yy
-2026-12-06 10:45:47,744 - INFO - URL在白名单中: 江苏卫视, https://tv.iill.top/migu/jsws
-2026-12-06 10:45:47,744 - INFO - URL在黑名单中: 江苏卫视, http://tvbox6.icu/tv/migu.php?id=jsws
-2026-12-06 10:45:47,744 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:45:47,797 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:45:47,906 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:45:47,946 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:45:48,019 - INFO - URL检查完成
-2026-12-06 10:45:48,035 - INFO - 开始检查URL
-2026-12-06 10:45:48,250 - INFO - URL在黑名单中: 重庆卫视, http://tvbox6.icu/tv/migu.php?id=cqws
-2026-12-06 10:45:48,250 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:45:48,303 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:45:48,413 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:45:48,455 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:45:48,528 - INFO - URL检查完成
-2026-12-06 10:45:48,545 - INFO - 开始检查URL
-2026-12-06 10:45:48,760 - INFO - URL在白名单中: 东南卫视, http://live.zohi.tv/video/s10001-fztv-3/index.m3u8
-2026-12-06 10:45:48,760 - INFO - URL在白名单中: 东南卫视, http://120.76.248.139/live/bfgd/4200000483.m3u8
-2026-12-06 10:45:48,761 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:45:48,815 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:45:48,921 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:45:48,962 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:45:49,035 - INFO - URL检查完成
-2026-12-06 10:45:49,052 - INFO - 开始检查URL
-2026-12-06 10:45:49,266 - INFO - URL在白名单中: 深圳卫视, http://112.27.235.94:8000/hls/33/index.m3u8
-2026-12-06 10:45:49,266 - INFO - URL在白名单中: 深圳卫视, http://183.215.134.239:19901/tsfile/live/0126_1.m3u8?key=txiptv&playlive=1&authid=0
-2026-12-06 10:45:49,266 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:45:49,320 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:45:49,427 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:45:49,469 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:45:49,543 - INFO - URL检查完成
-2026-12-06 10:45:49,559 - INFO - 开始检查URL
-2026-12-06 10:45:49,774 - INFO - URL在黑名单中: 广东卫视, https://migu.188766.xyz/?migutoken=57a4d59310e507a243a9e1faa1d7c83e&id=%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%86&type=yy
-2026-12-06 10:45:49,774 - INFO - URL在黑名单中: 广东卫视, https://migu.188766.xyz/?migutoken=6f089ea86b898d859145b20935c97f9a&id=%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%86&type=yy
-2026-12-06 10:45:49,774 - INFO - URL在黑名单中: 广东卫视, http://tvbox6.icu/tv/migu.php?id=gdws
-2026-12-06 10:45:49,774 - INFO - URL在白名单中: 广东卫视, http://183.215.134.239:19901/tsfile/live/0125_1.m3u8?key=txiptv&playlive=1&authid=0
-2026-12-06 10:45:49,775 - INFO - URL在白名单中: 广东卫视, http://183.215.134.239:19901/tsfile/live/0125_1.m3u8?key=txiptv&playlive=1&authid=0
-2026-12-06 10:45:49,775 - INFO - URL在白名单中: 广东卫视, http://222.169.85.8:9901/tsfile/live/0125_1.m3u8?key=txiptv&playlive=1&authid=0
-2026-12-06 10:45:49,775 - INFO - URL在黑名单中: 广东卫视, http://hlsztemgsplive.miguvideo.com:8080/ws_w/2018/gdws/gdws711/1000/index.m3u8?msisdn=20260209040208b7fdef1503cd41b3a15efc83c4616146&mdspid=&spid=699054&netType=0&sid=2202428795&pid=2028597139&timestamp=20260209040208&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=608831231&ParentNodeID=-99&assertID=2202428795&client_ip=218.28.233.106&SecurityKey=20260209040208&promotionId=&mvid=2202428795&mcid=500020&playurlVersion=WX-A1-9.1.1.3-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=a52d374097b5f15c689423533a043ba9
-2026-12-06 10:45:49,775 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:45:49,828 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:45:49,938 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:45:49,978 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:45:50,051 - INFO - URL检查完成
-2026-12-06 10:45:50,067 - INFO - 开始检查URL
-2026-12-06 10:45:50,280 - INFO - URL在黑名单中: 广西卫视, http://tvbox6.icu/tv/migu.php?id=gxws
-2026-12-06 10:45:50,280 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:45:50,332 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:45:50,439 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:45:50,480 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:45:50,553 - INFO - URL检查完成
-2026-12-06 10:45:50,569 - INFO - 开始检查URL
-2026-12-06 10:45:50,781 - INFO - URL在黑名单中: 甘肃卫视, http://tvbox6.icu/tv/migu.php?id=gsws
-2026-12-06 10:45:50,782 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:45:50,834 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:45:50,939 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:45:50,980 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:45:51,054 - INFO - URL检查完成
-2026-12-06 10:45:51,070 - INFO - 开始检查URL
-2026-12-06 10:45:51,282 - INFO - URL在黑名单中: 贵州卫视, http://tvbox6.icu/tv/migu.php?id=gzws
-2026-12-06 10:45:51,283 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:45:51,337 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:45:51,442 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:45:51,482 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:45:51,555 - INFO - URL检查完成
-2026-12-06 10:45:51,570 - INFO - 开始检查URL
-2026-12-06 10:45:51,783 - INFO - URL在白名单中: 河北卫视, http://120.76.248.139/live/bfgd/4200000108.m3u8
-2026-12-06 10:45:51,783 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:45:51,836 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:45:51,940 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:45:51,980 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:45:52,054 - INFO - URL检查完成
-2026-12-06 10:45:52,070 - INFO - 开始检查URL
-2026-12-06 10:45:52,283 - INFO - URL在黑名单中: 河南卫视, https://migu.188766.xyz/?migutoken=5c56f9fe9f7d7cefdf261569960c940b&id=%E6%B2%B3%E5%8D%97%E5%8D%AB%E8%A7%86%E9%AB%98%E6%B8%85&type=yy
-2026-12-06 10:45:52,283 - INFO - URL在黑名单中: 河南卫视, https://migu.188766.xyz/?migutoken=28652f0b3fb8db15e81f1b23084b9edf&id=%E6%B2%B3%E5%8D%97%E5%8D%AB%E8%A7%86&type=yy
-2026-12-06 10:45:52,283 - INFO - URL在黑名单中: 河南卫视, http://tvpull.dxhmt.cn:9081/tv/11425-1.m3u8
-2026-12-06 10:45:52,283 - INFO - URL在黑名单中: 河南卫视, http://tvbox6.icu/tv/migu.php?id=hnws
-2026-12-06 10:45:52,283 - INFO - URL在白名单中: 河南卫视, http://1.94.31.214/php/hntv.php?id=hnws
-2026-12-06 10:45:52,283 - INFO - URL在黑名单中: 河南卫视, https://t.freetv.fun/live/he-nan-wei-shi-13.php
-2026-12-06 10:45:52,283 - INFO - URL在黑名单中: 河南卫视, http://tvcdn.stream3.hndt.com/tv/65c4a6d5017e1000b2b6ea2500000000_transios/playlist.m3u8?wsSecret=88295ad4c23801b4db8f2e9c29bc4789&wsTime=1770595078
-2026-12-06 10:45:52,283 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:45:52,339 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:45:52,445 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:45:52,486 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:45:52,558 - INFO - URL检查完成
-2026-12-06 10:45:52,574 - INFO - 开始检查URL
-2026-12-06 10:45:52,786 - INFO - URL在白名单中: 黑龙江卫视, http://120.76.248.139/live/bfgd/4200000095.m3u8
-2026-12-06 10:45:52,786 - INFO - URL在白名单中: 黑龙江卫视, http://112.27.235.94:8000/hls/48/index.m3u8
-2026-12-06 10:45:52,786 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:45:52,838 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:45:52,944 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:45:52,985 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:45:53,058 - INFO - URL检查完成
-2026-12-06 10:45:53,074 - INFO - 开始检查URL
-2026-12-06 10:45:53,286 - INFO - URL在黑名单中: 湖北卫视, https://migu.188766.xyz/?migutoken=288b192300b89db840e4c9928a5de8b4&id=%E6%B9%96%E5%8C%97%E5%8D%AB%E8%A7%86&type=yy
-2026-12-06 10:45:53,286 - INFO - URL在黑名单中: 湖北卫视, https://migu.188766.xyz/?migutoken=8406a166fcb56b8ddf84e2efc0a5db82&id=%E6%B9%96%E5%8C%97%E5%8D%AB%E8%A7%86&type=yy
-2026-12-06 10:45:53,286 - INFO - URL在黑名单中: 湖北卫视, http://tvbox6.icu/tv/migu.php?id=hubws
-2026-12-06 10:45:53,286 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:45:53,339 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:45:53,444 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:45:53,484 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:45:53,556 - INFO - URL检查完成
-2026-12-06 10:45:53,573 - INFO - 开始检查URL
-2026-12-06 10:45:53,785 - INFO - URL在黑名单中: 江西卫视, https://migu.188766.xyz/?migutoken=8e7e43f88dc06a1f0d9667b237b7c60e&id=%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86&type=yy
-2026-12-06 10:45:53,785 - INFO - URL在黑名单中: 江西卫视, https://migu.188766.xyz/?migutoken=8e783e5cf54c7552bb4c7aecbeae7d40&id=%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86&type=yy
-2026-12-06 10:45:53,785 - INFO - URL在黑名单中: 江西卫视, http://tvbox6.icu/tv/migu.php?id=jxws
-2026-12-06 10:45:53,785 - INFO - URL在白名单中: 江西卫视, http://183.215.134.239:19901/tsfile/live/0138_1.m3u8?key=txiptv&playlive=1&authid=0
-2026-12-06 10:45:53,786 - INFO - URL在白名单中: 江西卫视, http://183.215.134.239:19901/tsfile/live/0138_1.m3u8?key=txiptv&playlive=1&authid=0
-2026-12-06 10:45:53,786 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:45:53,837 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:45:53,943 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:45:53,983 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:45:54,055 - INFO - URL检查完成
-2026-12-06 10:45:54,071 - INFO - 开始检查URL
-2026-12-06 10:45:54,283 - INFO - URL在黑名单中: 吉林卫视, https://migu.188766.xyz/?migutoken=51534e92696fee1c1f11a88f42af3e2d&id=%E5%90%89%E6%9E%97%E5%8D%AB%E8%A7%86&type=yy
-2026-12-06 10:45:54,283 - INFO - URL在黑名单中: 吉林卫视, http://tvbox6.icu/tv/migu.php?id=jlws
-2026-12-06 10:45:54,283 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:45:54,337 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:45:54,443 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:45:54,482 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:45:54,554 - INFO - URL检查完成
-2026-12-06 10:45:54,570 - INFO - 开始检查URL
-2026-12-06 10:45:54,796 - INFO - URL在黑名单中: 内蒙古卫视, https://migu.188766.xyz/?migutoken=df2081409752001dae3bff9d4c3ecd73&id=%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%AB%E8%A7%86&pp=1
-2026-12-06 10:45:54,796 - INFO - URL在黑名单中: 内蒙古卫视, https://migu.188766.xyz/?migutoken=b5858e0646147a6473f2d100c4c3eb88&id=%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%AB%E8%A7%86&pp=1
-2026-12-06 10:45:54,796 - INFO - URL在黑名单中: 内蒙古卫视, http://tvbox6.icu/tv/migu.php?id=nmws
-2026-12-06 10:45:54,796 - INFO - URL在白名单中: 内蒙古卫视, https://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8
-2026-12-06 10:45:54,796 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:45:54,922 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:45:55,033 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:45:55,109 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:45:55,224 - INFO - URL检查完成
-2026-12-06 10:45:55,241 - INFO - 开始检查URL
-2026-12-06 10:45:55,466 - INFO - URL在黑名单中: 辽宁卫视, https://migu.188766.xyz/?migutoken=ab330788c285a4cf92446a7e0a05fcc2&id=%E8%BE%BD%E5%AE%81%E5%8D%AB%E8%A7%86&type=yy
-2026-12-06 10:45:55,466 - INFO - URL在黑名单中: 辽宁卫视, http://43.251.226.89:8080/play/41.m3u8
-2026-12-06 10:45:55,466 - INFO - URL在黑名单中: 辽宁卫视, http://tvbox6.icu/tv/migu.php?id=lnws
-2026-12-06 10:45:55,466 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:45:55,522 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:45:55,635 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:45:55,709 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:45:55,783 - INFO - URL检查完成
-2026-12-06 10:45:55,799 - INFO - 开始检查URL
-2026-12-06 10:45:56,010 - INFO - URL在黑名单中: 宁夏卫视, http://43.251.226.89:8080/play/54.m3u8
-2026-12-06 10:45:56,010 - INFO - URL在黑名单中: 宁夏卫视, http://tvbox6.icu/tv/migu.php?id=nxws
-2026-12-06 10:45:56,010 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:45:56,062 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:45:56,168 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:45:56,208 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:45:56,280 - INFO - URL检查完成
-2026-12-06 10:45:56,297 - INFO - 开始检查URL
-2026-12-06 10:45:56,511 - INFO - URL在黑名单中: 青海卫视, https://migu.188766.xyz/?migutoken=055934c46e0598815d09fce07b763bd0&id=%E9%9D%92%E6%B5%B7%E5%8D%AB%E8%A7%86&type=yy
-2026-12-06 10:45:56,511 - INFO - URL在黑名单中: 青海卫视, http://43.251.226.89:8080/play/48.m3u8
-2026-12-06 10:45:56,511 - INFO - URL在白名单中: 青海卫视, http://120.76.248.139/live/bfgd/4200000111.m3u8
-2026-12-06 10:45:56,511 - INFO - URL在黑名单中: 青海卫视, http://tvbox6.icu/tv/migu.php?id=qhws
-2026-12-06 10:45:56,511 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:45:56,563 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:45:56,668 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:45:56,709 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:45:56,781 - INFO - URL检查完成
-2026-12-06 10:45:56,798 - INFO - 开始检查URL
-2026-12-06 10:45:57,010 - INFO - URL在白名单中: 山东卫视, http://120.76.248.139/live/bfgd/4200000099.m3u8
-2026-12-06 10:45:57,010 - INFO - URL在黑名单中: 山东卫视, http://tvbox6.icu/tv/migu.php?id=sdws
-2026-12-06 10:45:57,010 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:45:57,062 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:45:57,167 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:45:57,206 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:45:57,279 - INFO - URL检查完成
-2026-12-06 10:45:57,294 - INFO - 开始检查URL
-2026-12-06 10:45:57,506 - INFO - URL在白名单中: 天津卫视, http://112.27.235.94:8000/hls/42/index.m3u8
-2026-12-06 10:45:57,506 - INFO - URL在白名单中: 天津卫视, http://222.169.85.8:9901/tsfile/live/0135_1.m3u8?key=txiptv&playlive=1&authid=0
-2026-12-06 10:45:57,506 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:45:57,559 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:45:57,665 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:45:57,705 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:45:57,778 - INFO - URL检查完成
-2026-12-06 10:45:57,794 - INFO - 开始检查URL
-2026-12-06 10:45:58,006 - INFO - URL在黑名单中: 海南卫视, https://migu.188766.xyz/?migutoken=14faabef39292696f0a771e42955d81a&id=hn_hnws&type=sz
-2026-12-06 10:45:58,007 - INFO - URL在黑名单中: 海南卫视, https://migu.188766.xyz/?migutoken=9e2e9770c38fd57761d105d3603a9ed1&id=%E6%B5%B7%E5%8D%97%E5%8D%AB%E8%A7%86&type=yy
-2026-12-06 10:45:58,007 - INFO - URL在黑名单中: 海南卫视, http://nn.7x9d.cn/地方台8563/海南.php?id=hnws
-2026-12-06 10:45:58,007 - INFO - URL在白名单中: 海南卫视, http://nn.7x9d.cn/地方台8563/海南.php?id=hnws&?key=txiptv
-2026-12-06 10:45:58,007 - INFO - URL在白名单中: 海南卫视, http://120.76.248.139/live/bfgd/4200000473.m3u8
-2026-12-06 10:45:58,007 - INFO - URL在白名单中: 海南卫视, http://111.221.137.234:44330/tsfile/live/0117_1.m3u8?key=txiptv&playlive=0&authid=0
-2026-12-06 10:45:58,007 - INFO - URL在黑名单中: 海南卫视, http://tvbox6.icu/tv/migu.php?id=hinws
-2026-12-06 10:45:58,007 - INFO - URL在白名单中: 海南卫视, http://39.152.103.17:8089/tsfile/live/1046_1.m3u8
-2026-12-06 10:45:58,007 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:45:58,059 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:45:58,166 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:45:58,206 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:45:58,279 - INFO - URL检查完成
-2026-12-06 10:45:58,296 - INFO - 开始检查URL
-2026-12-06 10:45:58,508 - INFO - URL在黑名单中: 新疆卫视, http://tvbox6.icu/tv/migu.php?id=xjws
-2026-12-06 10:45:58,509 - INFO - URL在白名单中: 新疆卫视, http://218.84.12.186:8001/hls/main/playlist.m3u8?zxinjd;http://218.84.12.186:8001/hls/main/playlist.m3u8zxinjd
-2026-12-06 10:45:58,509 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:45:58,560 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:45:58,667 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:45:58,707 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:45:58,780 - INFO - URL检查完成
-2026-12-06 10:45:58,795 - INFO - 开始检查URL
-2026-12-06 10:45:59,008 - INFO - URL在黑名单中: 云南卫视, http://tvbox6.icu/tv/migu.php?id=ynws
-2026-12-06 10:45:59,008 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:45:59,060 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:45:59,166 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:45:59,206 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:45:59,278 - INFO - URL检查完成
-2026-12-06 10:45:59,295 - INFO - 开始检查URL
-2026-12-06 10:45:59,506 - INFO - URL在黑名单中: 西藏卫视, http://tvbox6.icu/tv/migu.php?id=xzws
-2026-12-06 10:45:59,506 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:45:59,558 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:45:59,663 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:45:59,703 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:45:59,775 - INFO - URL检查完成
-2026-12-06 10:45:59,792 - INFO - 开始检查URL
-2026-12-06 10:46:00,004 - INFO - URL在黑名单中: 海峡卫视, http://hlsbkmgsplive.miguvideo.com/migu/kailu/haixiaws/57/20230724/01.m3u8?msisdn=&Channel_ID=&ContentId=&HlsSubType=&HlsProfileId=&encrypt=
-2026-12-06 10:46:00,004 - INFO - URL在白名单中: 海峡卫视, http://8.138.7.223/tv/hxws.m3u8
-2026-12-06 10:46:00,005 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:46:00,057 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:46:00,164 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:46:00,204 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:46:00,276 - INFO - URL检查完成
-2026-12-06 10:46:00,292 - INFO - 开始检查URL
-2026-12-06 10:46:00,507 - INFO - URL在黑名单中: 兵团卫视, https://migu.188766.xyz/?migutoken=a30c3a7d0e33e403ebf88caf1f7be5e9&id=%E5%85%B5%E5%9B%A2%E5%8D%AB%E8%A7%86&type=yy
-2026-12-06 10:46:00,507 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:46:00,558 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:46:00,668 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:46:00,708 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:46:00,781 - INFO - URL检查完成
-2026-12-06 10:46:00,797 - INFO - 开始检查URL
-2026-12-06 10:46:01,012 - INFO - URL在白名单中: 安多卫视, https://liveout.xntv.tv/a65jur/90p2i1.m3u8?zqinghd
-2026-12-06 10:46:01,012 - INFO - URL在白名单中: 安多卫视, https://liveout.xntv.tv/a65jur/96iln2.m3u8
-2026-12-06 10:46:01,012 - INFO - URL在白名单中: 安多卫视, https://liveout.xntv.tv/a65jur/90p2i1.m3u8?zqing
-2026-12-06 10:46:01,013 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:46:01,066 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:46:01,174 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:46:01,215 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:46:01,289 - INFO - URL检查完成
-2026-12-06 10:46:01,305 - INFO - 开始检查URL
-2026-12-06 10:46:01,519 - INFO - URL在黑名单中: 农林卫视, https://migu.188766.xyz/?migutoken=b30d111cb1949ba27d8adc029e22b764&id=%E4%B8%AD%E5%9B%BD%E5%86%9C%E6%9E%97%E5%8D%AB%E8%A7%86&type=yy
-2026-12-06 10:46:01,520 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:46:01,572 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:46:01,679 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:46:01,720 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:46:01,794 - INFO - URL检查完成
-2026-12-06 10:46:01,810 - INFO - 开始检查URL
-2026-12-06 10:46:02,021 - INFO - URL在黑名单中: 三沙卫视, https://migu.188766.xyz/?migutoken=94d4cba38ba093b91ba52809e0b8eb46&id=hn_ssws&type=sz
-2026-12-06 10:46:02,021 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:46:02,077 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:46:02,185 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:46:02,226 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:46:02,300 - INFO - URL检查完成
-2026-12-06 10:46:02,317 - INFO - 开始检查URL
-2026-12-06 10:46:02,531 - INFO - URL在白名单中: 延边卫视, http://l.cztvcloud.com/channels/lantian/SXxinchang2/720p.m3u8#
-2026-12-06 10:46:02,532 - INFO - URL在白名单中: 延边卫视, http://l.cztvcloud.com/channels/lantian/SXxinchang2/720p.m3u8
-2026-12-06 10:46:02,532 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:46:02,585 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:46:02,694 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:46:02,735 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:46:02,808 - INFO - URL检查完成
-2026-12-06 10:46:02,824 - INFO - 开始检查URL
-2026-12-06 10:46:03,032 - INFO - URL在白名单中: TVBS新闻, https://smt.858.qzz.io/Smart.php?id=tvbs_n
-2026-12-06 10:46:03,033 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:46:03,089 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:46:03,195 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:46:03,236 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:46:03,309 - INFO - URL检查完成
-2026-12-06 10:46:03,325 - INFO - 开始检查URL
-2026-12-06 10:46:03,541 - INFO - URL在黑名单中: TVBSHD, https://tv.iill.top/litv/4gtv-4gtv073
-2026-12-06 10:46:03,541 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:46:03,594 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:46:03,701 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:46:03,742 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:46:03,815 - INFO - URL检查完成
-2026-12-06 10:46:03,831 - INFO - 开始检查URL
-2026-12-06 10:46:04,040 - INFO - URL在白名单中: 中天娱乐, https://smt.858.qzz.io/Smart.php?id=ctient
-2026-12-06 10:46:04,040 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:46:04,093 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:46:04,199 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:46:04,239 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:46:04,311 - INFO - URL检查完成
-2026-12-06 10:46:04,327 - INFO - 开始检查URL
-2026-12-06 10:46:04,539 - INFO - URL在白名单中: 中天新闻, https://smt.858.qzz.io/Smart.php?id=ctinews
-2026-12-06 10:46:04,540 - INFO - URL在白名单中: 中天新闻, http://stream-ali1.csslcloud.net/live/ogVoQHdbfd2ydsH4o82zYFquhPEy4XWeWisjW2fHs4Oew26P63.flv
-2026-12-06 10:46:04,540 - INFO - URL在白名单中: 中天新闻, http://jnzq.ohoyee.com:9080/live/fc.m3u8
-2026-12-06 10:46:04,540 - INFO - URL在白名单中: 中天新闻, http://xtvantsc.xyz/litv_ts.php?id=4gtv-4gtv009
-2026-12-06 10:46:04,540 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:46:04,592 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:46:04,695 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:46:04,735 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:46:04,807 - INFO - URL检查完成
-2026-12-06 10:46:04,824 - INFO - 开始检查URL
-2026-12-06 10:46:05,035 - INFO - URL在白名单中: 中天综合, https://smt.858.qzz.io/Smart.php?id=ctizhonghe
-2026-12-06 10:46:05,036 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:46:05,089 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:46:05,192 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:46:05,232 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:46:05,305 - INFO - URL检查完成
-2026-12-06 10:46:05,321 - INFO - 开始检查URL
-2026-12-06 10:46:05,532 - INFO - URL在白名单中: 中天亚洲, https://smt.858.qzz.io/Smart.php?id=ctiasia_twn
-2026-12-06 10:46:05,532 - INFO - URL在白名单中: 中天亚洲, http://xtvantsc.xyz/litv_ts.php?id=4gtv-4gtv109
-2026-12-06 10:46:05,532 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:46:05,584 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:46:05,688 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:46:05,728 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:46:05,801 - INFO - URL检查完成
-2026-12-06 10:46:05,817 - INFO - 开始检查URL
-2026-12-06 10:46:06,025 - INFO - URL在白名单中: 东森新闻, https://smt.858.qzz.io/Smart.php?id=ettvnews
-2026-12-06 10:46:06,025 - INFO - URL在白名单中: 东森新闻, http://stream-ali1.csslcloud.net/live/IfhEdN30gjBbSbfd2ySSKGFHHl6JFBwhgtYpQxoGIKytCfl1hl.flv
-2026-12-06 10:46:06,026 - INFO - URL在白名单中: 东森新闻, http://xtvantsc.xyz/litv_ts.php?id=4gtv-4gtv152
-2026-12-06 10:46:06,026 - INFO - URL在白名单中: 东森新闻, http://breezy-audrie-zspace-7524863c.koyeb.app/vipsir?token=leifeng&id=4gtv-4gtv152
-2026-12-06 10:46:06,026 - INFO - URL在白名单中: 东森新闻, http://xtvantsc.xyz/Smart.php?id=ettvnews
-2026-12-06 10:46:06,026 - INFO - URL在白名单中: 东森新闻, https://tv.iill.top/litv/4gtv-4gtv152
-2026-12-06 10:46:06,026 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:46:06,079 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:46:06,187 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:46:06,227 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:46:06,300 - INFO - URL检查完成
-2026-12-06 10:46:06,316 - INFO - 开始检查URL
-2026-12-06 10:46:06,528 - INFO - URL在白名单中: 东森戏剧, https://smt.858.qzz.io/Smart.php?id=ettvdrama
-2026-12-06 10:46:06,528 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:46:06,580 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:46:06,686 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:46:06,725 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:46:06,798 - INFO - URL检查完成
-2026-12-06 10:46:06,814 - INFO - 开始检查URL
-2026-12-06 10:46:07,025 - INFO - URL在白名单中: 东森洋片, https://smt.858.qzz.io/Smart.php?id=ettvwestern
-2026-12-06 10:46:07,025 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:46:07,078 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:46:07,183 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:46:07,223 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:46:07,296 - INFO - URL检查完成
-2026-12-06 10:46:07,312 - INFO - 开始检查URL
-2026-12-06 10:46:07,523 - INFO - URL在白名单中: 东森综合, https://smt.858.qzz.io/Smart.php?id=ettvzhonghe
-2026-12-06 10:46:07,523 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:46:07,575 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:46:07,681 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:46:07,722 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:46:07,795 - INFO - URL检查完成
-2026-12-06 10:46:07,811 - INFO - 开始检查URL
-2026-12-06 10:46:08,023 - INFO - URL在白名单中: 东森电影, https://smt.858.qzz.io/Smart.php?id=ettvmovie
-2026-12-06 10:46:08,023 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:46:08,078 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:46:08,185 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:46:08,226 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:46:08,298 - INFO - URL检查完成
-2026-12-06 10:46:08,314 - INFO - 开始检查URL
-2026-12-06 10:46:08,525 - INFO - URL在白名单中: 东森财经新闻, https://tv.iill.top/litv/4gtv-4gtv153
-2026-12-06 10:46:08,525 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:46:08,576 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:46:08,682 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:46:08,722 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:46:08,794 - INFO - URL检查完成
-2026-12-06 10:46:08,810 - INFO - 开始检查URL
-2026-12-06 10:46:09,021 - INFO - URL在白名单中: 三立戏剧台, https://smt.858.qzz.io/Smart.php?id=sanlixiju_twn
-2026-12-06 10:46:09,021 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:46:09,074 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:46:09,179 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:46:09,218 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:46:09,291 - INFO - URL检查完成
-2026-12-06 10:46:09,306 - INFO - 开始检查URL
-2026-12-06 10:46:09,518 - INFO - URL在白名单中: 三立新闻台, https://tv.iill.top/4gtv/229
-2026-12-06 10:46:09,518 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:46:09,570 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:46:09,674 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:46:09,715 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:46:09,787 - INFO - URL检查完成
-2026-12-06 10:46:09,803 - INFO - 开始检查URL
-2026-12-06 10:46:10,014 - INFO - URL在白名单中: 三立综合台, https://smt.858.qzz.io/Smart.php?id=sanlizhonghe
-2026-12-06 10:46:10,014 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:46:10,067 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:46:10,171 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:46:10,211 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:46:10,284 - INFO - URL检查完成
-2026-12-06 10:46:10,300 - INFO - 开始检查URL
-2026-12-06 10:46:10,511 - INFO - URL在白名单中: 台视, https://tv.iill.top/litv/4gtv-4gtv066
-2026-12-06 10:46:10,511 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:46:10,563 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:46:10,670 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:46:10,710 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:46:10,783 - INFO - URL检查完成
-2026-12-06 10:46:10,799 - INFO - 开始检查URL
-2026-12-06 10:46:11,010 - INFO - URL在白名单中: 台视新闻台, https://smt.858.qzz.io/Smart.php?id=ttvnews_twn
-2026-12-06 10:46:11,010 - INFO - URL在白名单中: 台视新闻台, http://stream-ali1.csslcloud.net/live/ofFqVir8hEYxZDb6y677FJxn0xrbfd2yPfOT6XuHngNXajvBUY.flv
-2026-12-06 10:46:11,010 - INFO - URL在白名单中: 台视新闻台, http://xtvantsc.xyz/litv_ts.php?id=4gtv-4gtv051
-2026-12-06 10:46:11,010 - INFO - URL在白名单中: 台视新闻台, http://breezy-audrie-zspace-7524863c.koyeb.app/vipsir?token=leifeng&id=4gtv-4gtv051
-2026-12-06 10:46:11,010 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:46:11,063 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:46:11,168 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:46:11,208 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:46:11,281 - INFO - URL检查完成
-2026-12-06 10:46:11,297 - INFO - 开始检查URL
-2026-12-06 10:46:11,510 - INFO - URL在白名单中: 公视新闻网, https://tv.iill.top/litv/4gtv-4gtv051
-2026-12-06 10:46:11,510 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:46:11,562 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:46:11,666 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:46:11,705 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:46:11,778 - INFO - URL检查完成
-2026-12-06 10:46:11,794 - INFO - 开始检查URL
-2026-12-06 10:46:12,004 - INFO - URL在白名单中: 公视台语台, https://smt.858.qzz.io/Smart.php?id=ctv2_twn
-2026-12-06 10:46:12,005 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:46:12,056 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:46:12,162 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:46:12,201 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:46:12,274 - INFO - URL检查完成
-2026-12-06 10:46:12,290 - INFO - 开始检查URL
-2026-12-06 10:46:12,503 - INFO - URL在白名单中: 民视, http://xtvantsc.xyz/litv_ts.php?id=4gtv-4gtv155
-2026-12-06 10:46:12,504 - INFO - URL在白名单中: 民视, http://breezy-audrie-zspace-7524863c.koyeb.app/vipsir?token=leifeng&id=4gtv-4gtv155
-2026-12-06 10:46:12,504 - INFO - URL在白名单中: 民视, http://stream-ali1.csslcloud.net/live/ERadomiHh4srbiVLuQH0M1KoLqTYrGUZBRAAxPowEwb8JN2Yf0.flv
-2026-12-06 10:46:12,504 - INFO - URL在白名单中: 民视, http://xtvantsc.xyz/litv_ts.php?id=4gtv-4gtv002
-2026-12-06 10:46:12,504 - INFO - URL在白名单中: 民视, http://breezy-audrie-zspace-7524863c.koyeb.app/vipsir?token=leifeng&id=4gtv-4gtv002
-2026-12-06 10:46:12,504 - INFO - URL在白名单中: 民视, https://tv.iill.top/litv/4gtv-4gtv002
-2026-12-06 10:46:12,504 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:46:12,556 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:46:12,660 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:46:12,700 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:46:12,773 - INFO - URL检查完成
-2026-12-06 10:46:12,790 - INFO - 开始检查URL
-2026-12-06 10:46:13,002 - INFO - URL在白名单中: 民视第一台, https://smt.858.qzz.io/Smart.php?id=lunghuajingdian_twn
-2026-12-06 10:46:13,002 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:46:13,054 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:46:13,160 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:46:13,199 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:46:13,272 - INFO - URL检查完成
-2026-12-06 10:46:13,288 - INFO - 开始检查URL
-2026-12-06 10:46:13,499 - INFO - URL在白名单中: 民视新闻台, https://smt.858.qzz.io/Smart.php?id=ftvnew_taiwan
-2026-12-06 10:46:13,499 - INFO - URL在白名单中: 民视新闻台, http://xtvantsc.xyz/litv_ts.php?id=litv-ftv13
-2026-12-06 10:46:13,499 - INFO - URL在白名单中: 民视新闻台, http://stream-ali1.csslcloud.net/live/5CkUiYhpTaUWibfd2yVPulg2rBioJ6XgbbmxF2hWNQyygV2U12.flv
-2026-12-06 10:46:13,499 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:46:13,552 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:46:13,656 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:46:13,696 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:46:13,769 - INFO - URL检查完成
-2026-12-06 10:46:13,785 - INFO - 开始检查URL
-2026-12-06 10:46:13,995 - INFO - URL在白名单中: 民视台湾台, http://breezy-audrie-zspace-7524863c.koyeb.app/vipsir?token=leifeng&id=4gtv-4gtv001
-2026-12-06 10:46:13,995 - INFO - URL在白名单中: 民视台湾台, http://xtvantsc.xyz/litv_ts.php?id=4gtv-4gtv001
-2026-12-06 10:46:13,995 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:46:14,047 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:46:14,155 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:46:14,196 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:46:14,270 - INFO - URL检查完成
-2026-12-06 10:46:14,286 - INFO - 开始检查URL
-2026-12-06 10:46:14,509 - INFO - URL在白名单中: 中视, https://tv.iill.top/litv/4gtv-4gtv040
-2026-12-06 10:46:14,509 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:46:14,562 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:46:14,672 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:46:14,713 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:46:14,786 - INFO - URL检查完成
-2026-12-06 10:46:14,802 - INFO - 开始检查URL
-2026-12-06 10:46:15,013 - INFO - URL在白名单中: 中视新闻台, https://smt.858.qzz.io/Smart.php?id=zhongshinews_twn
-2026-12-06 10:46:15,013 - INFO - URL在白名单中: 中视新闻台, http://stream-ali1.csslcloud.net/live/hNsy4N2Ykbfd2ywCSlOqFQ1aSenAhZLYUenP1IoaAltR3IXYOp.flv
-2026-12-06 10:46:15,013 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:46:15,065 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:46:15,176 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:46:15,216 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:46:15,290 - INFO - URL检查完成
-2026-12-06 10:46:15,307 - INFO - 开始检查URL
-2026-12-06 10:46:15,529 - INFO - URL在白名单中: 中视经典台, https://smt.858.qzz.io/Smart.php?id=zhongshi_twn
-2026-12-06 10:46:15,529 - INFO - URL在白名单中: 中视经典台, https://tv.iill.top/litv/4gtv-4gtv080
-2026-12-06 10:46:15,529 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:46:15,583 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:46:15,687 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:46:15,726 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:46:15,799 - INFO - URL检查完成
-2026-12-06 10:46:15,815 - INFO - 开始检查URL
-2026-12-06 10:46:16,025 - INFO - URL在白名单中: 八大戏剧, https://smt.858.qzz.io/Smart.php?id=badadrama
-2026-12-06 10:46:16,025 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:46:16,081 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:46:16,186 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:46:16,225 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:46:16,297 - INFO - URL检查完成
-2026-12-06 10:46:16,312 - INFO - 开始检查URL
-2026-12-06 10:46:16,523 - INFO - URL在白名单中: 八大第一, https://smt.858.qzz.io/Smart.php?id=badafirst
-2026-12-06 10:46:16,523 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:46:16,575 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:46:16,680 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:46:16,720 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:46:16,792 - INFO - URL检查完成
-2026-12-06 10:46:16,808 - INFO - 开始检查URL
-2026-12-06 10:46:17,019 - INFO - URL在白名单中: 八大综合, https://smt.858.qzz.io/Smart.php?id=badazhonghe
-2026-12-06 10:46:17,019 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:46:17,072 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:46:17,179 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:46:17,219 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:46:17,292 - INFO - URL检查完成
-2026-12-06 10:46:17,308 - INFO - 开始检查URL
-2026-12-06 10:46:17,518 - INFO - URL在白名单中: 八大精彩, https://tv.iill.top/litv/4gtv-4gtv034
-2026-12-06 10:46:17,518 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:46:17,571 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:46:17,675 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:46:17,714 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:46:17,787 - INFO - URL检查完成
-2026-12-06 10:46:17,802 - INFO - 开始检查URL
-2026-12-06 10:46:18,012 - INFO - URL在白名单中: 寰宇新闻, https://smt.858.qzz.io/Smart.php?id=huanyuxinwen_twn
-2026-12-06 10:46:18,012 - INFO - URL在白名单中: 寰宇新闻, http://stream-ali1.csslcloud.net/live/3cDvCNnbfd2yBiEhqihpaWdiHXNv7HnTEMRGcac8hxFeC1F9j6.flv
-2026-12-06 10:46:18,013 - INFO - URL在白名单中: 寰宇新闻, http://breezy-audrie-zspace-7524863c.koyeb.app/vipsir?token=leifeng&id=litv-longturn14
-2026-12-06 10:46:18,013 - INFO - URL在白名单中: 寰宇新闻, http://222.128.55.152:9080/live/hy.m3u8
-2026-12-06 10:46:18,013 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:46:18,064 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:46:18,168 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:46:18,207 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:46:18,279 - INFO - URL检查完成
-2026-12-06 10:46:18,294 - INFO - 开始检查URL
-2026-12-06 10:46:18,509 - INFO - URL在白名单中: 寰宇财经, https://smt.858.qzz.io/Smart.php?id=huanyutaiwan_twn
-2026-12-06 10:46:18,509 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:46:18,559 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:46:18,662 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:46:18,702 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:46:18,773 - INFO - URL检查完成
-2026-12-06 10:46:18,789 - INFO - 开始检查URL
-2026-12-06 10:46:18,999 - INFO - URL在白名单中: 华视, https://tv.iill.top/litv/4gtv-4gtv041
-2026-12-06 10:46:18,999 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:46:19,050 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:46:19,154 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:46:19,193 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:46:19,265 - INFO - URL检查完成
-2026-12-06 10:46:19,281 - INFO - 开始检查URL
-2026-12-06 10:46:19,494 - INFO - URL在白名单中: 华视新闻, http://xtvantsc.xyz/litv_ts.php?id=4gtv-4gtv052
-2026-12-06 10:46:19,494 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:46:19,545 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:46:19,649 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:46:19,688 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:46:19,759 - INFO - URL检查完成
-2026-12-06 10:46:19,775 - INFO - 开始检查URL
-2026-12-06 10:46:19,987 - INFO - URL在白名单中: 年代新闻, https://smt.858.qzz.io/Smart.php?id=niandainews_twn
-2026-12-06 10:46:19,987 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:46:20,038 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:46:20,142 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:46:20,182 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:46:20,253 - INFO - URL检查完成
-2026-12-06 10:46:20,269 - INFO - 开始检查URL
-2026-12-06 10:46:20,481 - INFO - URL在白名单中: 非凡新闻, https://smt.858.qzz.io/Smart.php?id=feifannews_twn
-2026-12-06 10:46:20,481 - INFO - URL在白名单中: 非凡新闻, http://xtvantsc.xyz/litv_ts.php?id=4gtv-4gtv010
-2026-12-06 10:46:20,481 - INFO - URL在白名单中: 非凡新闻, http://breezy-audrie-zspace-7524863c.koyeb.app/vipsir?token=leifeng&id=4gtv-4gtv010
-2026-12-06 10:46:20,481 - INFO - URL在白名单中: 非凡新闻, http://stream-ali1.csslcloud.net/live/7J22AJV6h8f24jkmoa5ahSzuCYjE5fVpCYYMEt9bfd2yHn4XG7.flv
-2026-12-06 10:46:20,481 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:46:20,532 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:46:20,635 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:46:20,678 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:46:20,750 - INFO - URL检查完成
-2026-12-06 10:46:20,767 - INFO - 开始检查URL
-2026-12-06 10:46:20,980 - INFO - URL在白名单中: 大爱电视, https://tv.iill.top/4gtv/209
-2026-12-06 10:46:20,980 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:46:21,033 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:46:21,140 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:46:21,181 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:46:21,254 - INFO - URL检查完成
-2026-12-06 10:46:21,270 - INFO - 开始检查URL
-2026-12-06 10:46:21,490 - INFO - URL在白名单中: 人间卫视, https://tv.iill.top/4gtv/210
-2026-12-06 10:46:21,490 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:46:21,543 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:46:21,649 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:46:21,689 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:46:21,762 - INFO - URL检查完成
-2026-12-06 10:46:21,778 - INFO - 开始检查URL
-2026-12-06 10:46:21,991 - INFO - URL在白名单中: 纬来综合, https://smt.858.qzz.io/Smart.php?id=videolandzonghe
-2026-12-06 10:46:21,991 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:46:22,042 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:46:22,146 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:46:22,186 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:46:22,258 - INFO - URL检查完成
-2026-12-06 10:46:22,273 - INFO - 开始检查URL
-2026-12-06 10:46:22,484 - INFO - URL在白名单中: 纬来电影, https://smt.858.qzz.io/Smart.php?id=videolandmovie
-2026-12-06 10:46:22,485 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:46:22,536 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:46:22,642 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:46:22,683 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:46:22,755 - INFO - URL检查完成
-2026-12-06 10:46:22,771 - INFO - 开始检查URL
-2026-12-06 10:46:22,980 - INFO - URL在白名单中: 纬来日本, https://smt.858.qzz.io/Smart.php?id=videolandjapan
-2026-12-06 10:46:22,980 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:46:23,032 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:46:23,138 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:46:23,180 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:46:23,259 - INFO - URL检查完成
-2026-12-06 10:46:23,281 - INFO - 开始检查URL
-2026-12-06 10:46:23,499 - INFO - URL在白名单中: 纬来体育, https://smt.858.qzz.io/Smart.php?id=videolandsport
-2026-12-06 10:46:23,499 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:46:23,550 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:46:23,654 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:46:23,693 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:46:23,766 - INFO - URL检查完成
-2026-12-06 10:46:23,782 - INFO - 开始检查URL
-2026-12-06 10:46:23,991 - INFO - URL在白名单中: 靖天日本台, https://tv.iill.top/litv/4gtv-4gtv047
-2026-12-06 10:46:23,992 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:46:24,043 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:46:24,147 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:46:24,187 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:46:24,260 - INFO - URL检查完成
-2026-12-06 10:46:24,276 - INFO - 开始检查URL
-2026-12-06 10:46:24,490 - INFO - URL在白名单中: 靖天卡通台, https://tv.iill.top/litv/4gtv-4gtv044
-2026-12-06 10:46:24,490 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:46:24,540 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:46:24,645 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:46:24,696 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:46:24,768 - INFO - URL检查完成
-2026-12-06 10:46:24,784 - INFO - 开始检查URL
-2026-12-06 10:46:24,995 - INFO - URL在白名单中: 靖洋卡通 Nice Bingo, https://tv.iill.top/litv/4gtv-4gtv057
-2026-12-06 10:46:24,995 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:46:25,046 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:46:25,149 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:46:25,189 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:46:25,261 - INFO - URL检查完成
-2026-12-06 10:46:25,277 - INFO - 开始检查URL
-2026-12-06 10:46:25,487 - INFO - URL在白名单中: 龙华偶像, https://tv.iill.top/litv/litv-longturn12
-2026-12-06 10:46:25,488 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:46:25,541 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:46:25,643 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:46:25,682 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:46:25,754 - INFO - URL检查完成
-2026-12-06 10:46:25,770 - INFO - 开始检查URL
-2026-12-06 10:46:25,980 - INFO - URL在白名单中: 龙华戏剧, https://tv.iill.top/litv/litv-longturn18
-2026-12-06 10:46:25,980 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:46:26,031 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:46:26,137 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:46:26,178 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:46:26,250 - INFO - URL检查完成
-2026-12-06 10:46:26,266 - INFO - 开始检查URL
-2026-12-06 10:46:26,477 - INFO - URL在白名单中: 龙华经典, https://tv.iill.top/litv/litv-longturn21
-2026-12-06 10:46:26,477 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:46:26,531 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:46:26,640 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:46:26,682 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:46:26,755 - INFO - URL检查完成
-2026-12-06 10:46:26,771 - INFO - 开始检查URL
-2026-12-06 10:46:26,984 - INFO - URL在白名单中: 龙华电影, https://tv.iill.top/litv/litv-longturn03
-2026-12-06 10:46:26,984 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:46:27,037 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:46:27,143 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:46:27,183 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:46:27,257 - INFO - URL检查完成
-2026-12-06 10:46:27,280 - INFO - 开始检查URL
-2026-12-06 10:46:27,512 - INFO - URL在白名单中: 龙华日韩, https://tv.iill.top/litv/litv-longturn11
-2026-12-06 10:46:27,512 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:46:27,565 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:46:27,668 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:46:27,707 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:46:27,779 - INFO - URL检查完成
-2026-12-06 10:46:27,795 - INFO - 开始检查URL
-2026-12-06 10:46:28,007 - INFO - URL在白名单中: 龙华卡通, https://tv.iill.top/litv/litv-longturn01
-2026-12-06 10:46:28,007 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:46:28,059 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:46:28,162 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:46:28,202 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:46:28,274 - INFO - URL检查完成
-2026-12-06 10:46:28,290 - INFO - 开始检查URL
-2026-12-06 10:46:28,501 - INFO - URL在白名单中: 探索亚洲, https://smt.858.qzz.io/Smart.php?id=discoverytwn_twn
-2026-12-06 10:46:28,501 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:46:28,552 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:46:28,656 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:46:28,697 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:46:28,769 - INFO - URL检查完成
-2026-12-06 10:46:28,785 - INFO - 开始检查URL
-2026-12-06 10:46:28,994 - INFO - URL在白名单中: 博斯网球, https://tv.iill.top/litv/litv-longturn09
-2026-12-06 10:46:28,994 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:46:29,046 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:46:29,149 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:46:29,190 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:46:29,263 - INFO - URL检查完成
-2026-12-06 10:46:29,278 - INFO - 开始检查URL
-2026-12-06 10:46:29,488 - INFO - URL在黑名单中: 博斯高球一, https://tv.iill.top/litv/litv-longturn05
-2026-12-06 10:46:29,488 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:46:29,540 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:46:29,644 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:46:29,684 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:46:29,757 - INFO - URL检查完成
-2026-12-06 10:46:29,773 - INFO - 开始检查URL
-2026-12-06 10:46:29,987 - INFO - URL在白名单中: 美亚电影, https://smt.858.qzz.io/Smart.php?id=meiyamovie_twn
-2026-12-06 10:46:29,987 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:46:30,038 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:46:30,141 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:46:30,181 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:46:30,253 - INFO - URL检查完成
-2026-12-06 10:46:30,268 - INFO - 开始检查URL
-2026-12-06 10:46:30,482 - INFO - URL在黑名单中: MTV Live, https://tv.iill.top/4gtv/213
-2026-12-06 10:46:30,482 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:46:30,537 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:46:30,640 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:46:30,680 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:46:30,752 - INFO - URL检查完成
-2026-12-06 10:46:30,767 - INFO - 开始检查URL
-2026-12-06 10:46:30,976 - INFO - URL在白名单中: GINX Esports TV, https://tv.iill.top/litv/4gtv-4gtv053
-2026-12-06 10:46:30,977 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:46:31,028 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:46:31,131 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:46:31,172 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:46:31,244 - INFO - URL检查完成
-2026-12-06 10:46:31,259 - INFO - 开始检查URL
-2026-12-06 10:46:31,469 - INFO - URL在白名单中: 时尚运动X, https://tv.iill.top/4gtv/277
-2026-12-06 10:46:31,469 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:46:31,520 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:46:31,626 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:46:31,666 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:46:31,739 - INFO - URL检查完成
-2026-12-06 10:46:31,754 - INFO - 开始检查URL
-2026-12-06 10:46:31,963 - INFO - URL在黑名单中: AMC最爱电影, https://tv.iill.top/litv/4gtv-4gtv017
-2026-12-06 10:46:31,964 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:46:32,015 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:46:32,122 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:46:32,161 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:46:32,234 - INFO - URL检查完成
-2026-12-06 10:46:32,249 - INFO - 开始检查URL
-2026-12-06 10:46:32,460 - INFO - URL在白名单中: 凤凰卫视中文台, http://43.152.143.193:80/1.v.smtcdns.net/tvlive.fengshows.cn/live/0701pcc72.flv
-2026-12-06 10:46:32,460 - INFO - URL在黑名单中: 凤凰卫视中文台, https://migu.188766.xyz/?migutoken=dafea9a89f8759bcd04edfafc63b435d&id=fhzw&pp=1
-2026-12-06 10:46:32,460 - INFO - URL在黑名单中: 凤凰卫视中文台, https://migu.188766.xyz/?migutoken=bf161ac290d85d4778ebc36e83daeb42&id=phoenixtv_hd&type=dy
-2026-12-06 10:46:32,460 - INFO - URL在黑名单中: 凤凰卫视中文台, https://mgev.188766.xyz/?migutoken=3267cd6151f58a4919b93c0e63f69337&id=fhzw&pp=1
-2026-12-06 10:46:32,460 - INFO - URL在黑名单中: 凤凰卫视中文台, https://migu.188766.xyz/?migutoken=866341f35ab82e48dea654d12b6e5881&id=hk_fhzw&type=dy
-2026-12-06 10:46:32,460 - INFO - URL在白名单中: 凤凰卫视中文台, http://218.104.239.114:9901/tsfile/live/1013_1.m3u8
-2026-12-06 10:46:32,460 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:46:32,512 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:46:32,618 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:46:32,657 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:46:32,731 - INFO - URL检查完成
-2026-12-06 10:46:32,747 - INFO - 开始检查URL
-2026-12-06 10:46:32,957 - INFO - URL在白名单中: 凤凰卫视资讯台, http://43.152.143.193:80/1.v.smtcdns.net/tvlive.fengshows.cn/live/0701pin72.flv
-2026-12-06 10:46:32,957 - INFO - URL在黑名单中: 凤凰卫视资讯台, https://migu.188766.xyz/?migutoken=9b308c31f6f659e7ee7bc6bb4b3cfff9&id=fhzx&pp=1
-2026-12-06 10:46:32,957 - INFO - URL在黑名单中: 凤凰卫视资讯台, https://migu.188766.xyz/?migutoken=5a850debc67f6090a63d625e8a4b9764&id=phoenixinfo_hd&type=dy
-2026-12-06 10:46:32,957 - INFO - URL在黑名单中: 凤凰卫视资讯台, https://mgev.188766.xyz/?migutoken=85fccb710060e734ed36c45940532bff&id=fhzx&pp=1
-2026-12-06 10:46:32,957 - INFO - URL在黑名单中: 凤凰卫视资讯台, https://migu.188766.xyz/?migutoken=902dd46104f7da4e91108d392b281213&id=hk_fhzx&type=dy
-2026-12-06 10:46:32,957 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:46:33,009 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:46:33,116 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:46:33,155 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:46:33,228 - INFO - URL检查完成
-2026-12-06 10:46:33,243 - INFO - 开始检查URL
-2026-12-06 10:46:33,456 - INFO - URL在白名单中: 凤凰卫视香港台, http://43.152.143.193:80/1.v.smtcdns.net/tvlive.fengshows.cn/live/0701phk72.flv
-2026-12-06 10:46:33,456 - INFO - URL在黑名单中: 凤凰卫视香港台, https://migu.188766.xyz/?migutoken=407dc0f7365332e4297cc4be4e80ab8b&id=fhhk&pp=1
-2026-12-06 10:46:33,456 - INFO - URL在黑名单中: 凤凰卫视香港台, https://migu.188766.xyz/?migutoken=8ea86101844c05d6675be46a790325aa&id=hkphoenix_twn&type=dy
-2026-12-06 10:46:33,456 - INFO - URL在黑名单中: 凤凰卫视香港台, https://mgev.188766.xyz/?migutoken=0c151f885334200f0142117a9e167f8c&id=fhhk&pp=1
-2026-12-06 10:46:33,456 - INFO - URL在黑名单中: 凤凰卫视香港台, https://migu.188766.xyz/?migutoken=d88da94088e229852fad7e3b27e37c04&id=hk_fhhk&type=dy
-2026-12-06 10:46:33,456 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:46:33,508 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:46:33,615 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:46:33,657 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:46:33,731 - INFO - URL检查完成
-2026-12-06 10:46:33,747 - INFO - 开始检查URL
-2026-12-06 10:46:33,960 - INFO - URL在黑名单中: 翡翠台, https://migu.188766.xyz/?migutoken=6ff40ca6e9a458a448fdb09a33919405&id=%E7%BF%A1%E7%BF%A0%E5%8F%B0&pp=1
-2026-12-06 10:46:33,960 - INFO - URL在黑名单中: 翡翠台, https://migu.188766.xyz/?migutoken=af18bef2634b43fa854485eefdd5a91d&id=jade_twn&type=dy
-2026-12-06 10:46:33,960 - INFO - URL在黑名单中: 翡翠台, https://migu.188766.xyz/?migutoken=04145df78ef83eef5b830ef166351e04&id=hk_fct&type=dy
-2026-12-06 10:46:33,960 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:46:34,014 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:46:34,124 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:46:34,164 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:46:34,238 - INFO - URL检查完成
-2026-12-06 10:46:34,254 - INFO - 开始检查URL
-2026-12-06 10:46:34,467 - INFO - URL在黑名单中: TVB明珠台, https://migu.188766.xyz/?migutoken=2cd4c549faf4bb0b9d50f4547a25aa13&id=pearl_twn&type=dy
-2026-12-06 10:46:34,467 - INFO - URL在黑名单中: TVB明珠台, https://migu.188766.xyz/?migutoken=bc0f802ab684ad9377fe77a79c51de79&id=hk_mzt&type=dy
-2026-12-06 10:46:34,467 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:46:34,519 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:46:34,625 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:46:34,665 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:46:34,737 - INFO - URL检查完成
-2026-12-06 10:46:34,753 - INFO - 开始检查URL
-2026-12-06 10:46:34,961 - INFO - URL在黑名单中: TVB星河, https://migu.188766.xyz/?migutoken=fa5509d3453723e42e49f4187e199f7c&id=hk_tvbxh&type=dy
-2026-12-06 10:46:34,962 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:46:35,012 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:46:35,119 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:46:35,158 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:46:35,230 - INFO - URL检查完成
-2026-12-06 10:46:35,245 - INFO - 开始检查URL
-2026-12-06 10:46:35,455 - INFO - URL在白名单中: TVB功夫台, https://lb-mvtv-live.v2h-cdn.com/redirect/asia_action1/1asia_action.stream?type=m3u8
-2026-12-06 10:46:35,455 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:46:35,508 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:46:35,614 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:46:35,652 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:46:35,725 - INFO - URL检查完成
-2026-12-06 10:46:35,741 - INFO - 开始检查URL
-2026-12-06 10:46:35,955 - INFO - URL在白名单中: RTHK33, https://rthktv33-live.akamaized.net/hls/live/2101641/RTHKTV33/stream05/streamPlaylist.m3u8
-2026-12-06 10:46:35,955 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:46:36,009 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:46:36,120 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:46:36,161 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:46:36,235 - INFO - URL检查完成
-2026-12-06 10:46:36,251 - INFO - 开始检查URL
-2026-12-06 10:46:36,464 - INFO - URL在白名单中: RTHK34, https://rthktv34-live.akamaized.net/hls/live/2101642/RTHKTV34/stream05/streamPlaylist.m3u8
-2026-12-06 10:46:36,464 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:46:36,515 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:46:36,621 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:46:36,660 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:46:36,733 - INFO - URL检查完成
-2026-12-06 10:46:36,749 - INFO - 开始检查URL
-2026-12-06 10:46:36,960 - INFO - URL在白名单中: RTHK35, https://rthktv35-live.akamaized.net/hls/live/2101643/RTHKTV35/stream05/streamPlaylist.m3u8
-2026-12-06 10:46:36,960 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:46:37,013 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:46:37,119 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:46:37,159 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:46:37,232 - INFO - URL检查完成
-2026-12-06 10:46:37,247 - INFO - 开始检查URL
-2026-12-06 10:46:37,457 - INFO - URL在黑名单中: HOY77, https://migu.188766.xyz/?migutoken=9cd32ab08eaf1f9ab6155d8342a6c0b3&id=hk_hoy&type=dy
-2026-12-06 10:46:37,457 - INFO - 去重文件: blacklist.txt
-2026-12-06 10:46:37,510 - INFO - 去重文件: whitelist.txt
-2026-12-06 10:46:37,619 - INFO - 删除空行: blacklist.txt
-2026-12-06 10:46:37,660 - INFO - 删除空行: whitelist.txt
-2026-12-06 10:46:37,732 - INFO - URL检查完成
-2026-12-06 10:46:37,748 - INFO - 频道URL更新完成
-2026-12-06 10:46:37,748 - INFO - 更新M3U和TXT文件完成
+2026-12-07 10:53:22,260 - INFO - 开始过滤源URL和匹配模板
+2026-12-07 10:53:22,260 - INFO - 开始过滤源URL
+2026-12-07 10:53:22,260 - INFO - 开始解析模板文件: litedemo.txt
+2026-12-07 10:53:22,261 - INFO - 模板文件解析完成: litedemo.txt
+2026-12-07 10:53:22,261 - INFO - 开始解析修正文件: correction.txt
+2026-12-07 10:53:22,261 - INFO - 修正文件解析完成: correction.txt
+2026-12-07 10:53:22,261 - INFO - 开始获取频道: https://iptv.catvod.com/tv.m3u
+2026-12-07 10:53:22,367 - ERROR - url: https://iptv.catvod.com/tv.m3u 爬取失败❌, Error: 403 Client Error: Forbidden for url: https://iptv.catvod.com/tv.m3u
+2026-12-07 10:53:22,367 - INFO - 开始获取频道: https://raw.githubusercontent.com/develop202/migu_video/refs/heads/main/interface.txt
+2026-12-07 10:53:22,471 - INFO - url: https://raw.githubusercontent.com/develop202/migu_video/refs/heads/main/interface.txt 获取成功，判断为txt格式
+2026-12-07 10:53:22,471 - INFO - 开始获取频道: https://raw.githubusercontent.com/redrainl/iptv/main/speedtest/zubo_fofa.txt
+2026-12-07 10:53:22,621 - ERROR - url: https://raw.githubusercontent.com/redrainl/iptv/main/speedtest/zubo_fofa.txt 爬取失败❌, Error: 404 Client Error: Not Found for url: https://raw.githubusercontent.com/redrainl/iptv/main/speedtest/zubo_fofa.txt
+2026-12-07 10:53:22,621 - INFO - 开始获取频道: https://raw.githubusercontent.com/pxiptv/live/main/iptv.txt
+2026-12-07 10:53:22,768 - INFO - url: https://raw.githubusercontent.com/pxiptv/live/main/iptv.txt 获取成功，判断为txt格式
+2026-12-07 10:53:22,769 - INFO - url: https://raw.githubusercontent.com/pxiptv/live/main/iptv.txt 爬取成功✅，包含频道分类: 🇨🇳央视频道🇨🇳, 🛰️卫视频道🛰️, 🇭🇰港澳台🇭🇰, 🏆咪咕体育🏆, 🥝精品频道🥝, 🤩3D频道🤩
+2026-12-07 10:53:22,769 - INFO - 开始获取频道: http://tv.850930.xyz/gather.m3u
+2026-12-07 10:53:24,165 - INFO - url: http://tv.850930.xyz/gather.m3u 获取成功，判断为m3u格式
+2026-12-07 10:53:24,167 - INFO - url: http://tv.850930.xyz/gather.m3u 爬取成功✅，包含频道分类: •温馨「提示」, •4K「IPV4」, •咪咕「TV」, •咪咕「足球」, •咪咕「NBA」, •咪咕「体育」, •港澳「限制」, •台湾「限制」, •广东「特产」, •特色「混搭」, •游戏「赛事」, •影视「轮播」, •广播「壹」, •广播「贰」, •韩国「KO」, •日本「JP」, --------------------------, •myTV「请到GitHub获取」, ---------------------------
+2026-12-07 10:53:24,168 - INFO - 开始获取频道: https://raw.githubusercontent.com/wwb521/live/main/tv.m3u
+2026-12-07 10:53:24,268 - INFO - url: https://raw.githubusercontent.com/wwb521/live/main/tv.m3u 获取成功，判断为m3u格式
+2026-12-07 10:53:24,268 - INFO - url: https://raw.githubusercontent.com/wwb521/live/main/tv.m3u 爬取成功✅，包含频道分类: 央视频道, 卫视频道
+2026-12-07 10:53:24,269 - INFO - 开始匹配频道
+2026-12-07 10:53:24,280 - INFO - 频道匹配完成
+2026-12-07 10:53:24,280 - INFO - 源URL过滤完成
+2026-12-07 10:53:24,280 - INFO - 过滤源URL和匹配模板完成
+2026-12-07 10:53:24,280 - INFO - 开始更新M3U和TXT文件
+2026-12-07 10:53:24,280 - INFO - 开始更新频道URL到M3U文件
+2026-12-07 10:53:24,280 - INFO - 开始检查URL
+2026-12-07 10:53:24,433 - INFO - URL在黑名单中: CCTV1, https://migu.188766.xyz/?migutoken=50b17da85782ad968983c2746a3ecf59&id=CCTV1&type=yy
+2026-12-07 10:53:24,433 - INFO - URL在黑名单中: CCTV1, https://migu.188766.xyz/?migutoken=058116fbb26e8951fe2155c9a751d905&id=CCTV1&type=yy
+2026-12-07 10:53:24,433 - INFO - URL在黑名单中: CCTV1, http://tvbox6.icu/tv/migu.php?id=cctv1
+2026-12-07 10:53:24,433 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:53:24,474 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:53:24,554 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:53:24,581 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:53:24,627 - INFO - URL检查完成
+2026-12-07 10:53:24,639 - INFO - 开始检查URL
+2026-12-07 10:53:24,783 - INFO - URL在黑名单中: CCTV2, https://migu.188766.xyz/?migutoken=7841b8adc4bcfdcca35794067f014d25&id=CCTV2&type=yy
+2026-12-07 10:53:24,783 - INFO - URL在黑名单中: CCTV2, https://migu.188766.xyz/?migutoken=579981f6c852e250e5d5ff746e20c1da&id=CCTV2&type=yy
+2026-12-07 10:53:24,783 - INFO - URL在黑名单中: CCTV2, http://43.251.226.89:8080/play/2.m3u8
+2026-12-07 10:53:24,784 - INFO - URL在白名单中: CCTV2, http://112.27.235.94:8000/hls/2/index.m3u8
+2026-12-07 10:53:24,784 - INFO - URL在黑名单中: CCTV2, http://tvbox6.icu/tv/migu.php?id=cctv2
+2026-12-07 10:53:24,784 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:53:24,820 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:53:24,895 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:53:24,920 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:53:24,966 - INFO - URL检查完成
+2026-12-07 10:53:24,977 - INFO - 开始检查URL
+2026-12-07 10:53:25,121 - INFO - URL在黑名单中: CCTV3, https://migu.188766.xyz/?migutoken=c6891ddd9767e0c9f9b0f9a3aaf90c8b&id=CCTV3&type=yy
+2026-12-07 10:53:25,121 - INFO - URL在白名单中: CCTV3, http://183.215.134.239:19901/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0
+2026-12-07 10:53:25,121 - INFO - URL在白名单中: CCTV3, http://39.152.103.17:8089/tsfile/live/1002_1.m3u8
+2026-12-07 10:53:25,121 - INFO - URL在白名单中: CCTV3, http://222.169.85.8:9901/tsfile/live/0003_1.m3u8?key=txiptv&playlive=1&authid=0
+2026-12-07 10:53:25,121 - INFO - URL在黑名单中: CCTV3, http://tvbox6.icu/tv/migu.php?id=cctv3
+2026-12-07 10:53:25,121 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:53:25,159 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:53:25,234 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:53:25,259 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:53:25,305 - INFO - URL检查完成
+2026-12-07 10:53:25,317 - INFO - 开始检查URL
+2026-12-07 10:53:25,460 - INFO - URL在黑名单中: CCTV4, https://migu.188766.xyz/?migutoken=e6a7be05ac76970c85926ce47a4d9c16&id=CCTV4&type=yy
+2026-12-07 10:53:25,460 - INFO - URL在黑名单中: CCTV4, https://migu.188766.xyz/?migutoken=c228696a8c2f743d3ef216f344a98977&id=CCTV4&type=yy
+2026-12-07 10:53:25,460 - INFO - URL在黑名单中: CCTV4, http://tvbox6.icu/tv/migu.php?id=cctv4
+2026-12-07 10:53:25,461 - INFO - URL在黑名单中: CCTV4, http://tvbox6.icu/tv/migu.php?id=cctv4o
+2026-12-07 10:53:25,461 - INFO - URL在黑名单中: CCTV4, http://tvbox6.icu/tv/migu.php?id=cctv4a
+2026-12-07 10:53:25,461 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:53:25,498 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:53:25,572 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:53:25,598 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:53:25,643 - INFO - URL检查完成
+2026-12-07 10:53:25,654 - INFO - 开始检查URL
+2026-12-07 10:53:25,798 - INFO - URL在黑名单中: CCTV5, https://migu.188766.xyz/?migutoken=8c596235c383b8d21a8db06fa3a6341f&id=CCTV5&type=yy
+2026-12-07 10:53:25,798 - INFO - URL在黑名单中: CCTV5, https://migu.188766.xyz/?migutoken=27cb71aa8c5613fa445122fc0f66fa66&id=CCTV5&type=yy
+2026-12-07 10:53:25,798 - INFO - URL在白名单中: CCTV5, http://43.251.226.89:8080/play/5.m3u8
+2026-12-07 10:53:25,798 - INFO - URL在黑名单中: CCTV5, http://tvbox6.icu/tv/migu.php?id=cctv5
+2026-12-07 10:53:25,798 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:53:25,835 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:53:25,909 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:53:25,935 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:53:25,980 - INFO - URL检查完成
+2026-12-07 10:53:25,991 - INFO - 开始检查URL
+2026-12-07 10:53:26,134 - INFO - URL在黑名单中: CCTV5+, https://migu.188766.xyz/?migutoken=c079a5251fc80c1d24fc1dcc7fd22857&id=CCTV5p&type=yy
+2026-12-07 10:53:26,134 - INFO - URL在黑名单中: CCTV5+, https://migu.188766.xyz/?migutoken=d2cd1916deb6f266df065efa10cb9dc4&id=CCTV5p&type=yy
+2026-12-07 10:53:26,134 - INFO - URL在白名单中: CCTV5+, http://112.27.235.94:8000/hls/6/index.m3u8
+2026-12-07 10:53:26,134 - INFO - URL在黑名单中: CCTV5+, http://43.251.226.89:8080/play/6.m3u8
+2026-12-07 10:53:26,135 - INFO - URL在白名单中: CCTV5+, http://120.76.248.139/live/bfgd/4200000246.m3u8
+2026-12-07 10:53:26,135 - INFO - URL在黑名单中: CCTV5+, http://tvbox6.icu/tv/migu.php?id=cctv5p
+2026-12-07 10:53:26,135 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:53:26,172 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:53:26,247 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:53:26,272 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:53:26,317 - INFO - URL检查完成
+2026-12-07 10:53:26,329 - INFO - 开始检查URL
+2026-12-07 10:53:26,474 - INFO - URL在黑名单中: CCTV6, https://migu.188766.xyz/?migutoken=095457749dc05a731a395617ab04949c&id=CCTV6&type=yy
+2026-12-07 10:53:26,474 - INFO - URL在黑名单中: CCTV6, http://43.251.226.89:8080/play/7.m3u8
+2026-12-07 10:53:26,474 - INFO - URL在黑名单中: CCTV6, http://tvbox6.icu/tv/migu.php?id=cctv6
+2026-12-07 10:53:26,474 - INFO - URL在白名单中: CCTV6, http://112.27.235.94:8000/hls/7/index.m3u8
+2026-12-07 10:53:26,474 - INFO - URL在黑名单中: CCTV6, http://xxwx.yoesun.com/xxw/1905电影网.php?id=cctv6
+2026-12-07 10:53:26,474 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:53:26,512 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:53:26,588 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:53:26,613 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:53:26,658 - INFO - URL检查完成
+2026-12-07 10:53:26,670 - INFO - 开始检查URL
+2026-12-07 10:53:26,814 - INFO - URL在黑名单中: CCTV7, https://migu.188766.xyz/?migutoken=5d5172943342247b1cb222a9ac5fc466&id=CCTV7&type=yy
+2026-12-07 10:53:26,815 - INFO - URL在白名单中: CCTV7, http://43.251.226.89:8080/play/8.m3u8
+2026-12-07 10:53:26,815 - INFO - URL在黑名单中: CCTV7, http://tvbox6.icu/tv/migu.php?id=cctv7
+2026-12-07 10:53:26,815 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:53:26,852 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:53:26,926 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:53:26,951 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:53:26,996 - INFO - URL检查完成
+2026-12-07 10:53:27,007 - INFO - 开始检查URL
+2026-12-07 10:53:27,150 - INFO - URL在黑名单中: CCTV8, https://migu.188766.xyz/?migutoken=bf7c0c509e507d01741102d404b99746&id=CCTV8&type=yy
+2026-12-07 10:53:27,151 - INFO - URL在黑名单中: CCTV8, https://migu.188766.xyz/?migutoken=8a0286a4ddfe3a0094414176b502c024&id=CCTV8&type=yy
+2026-12-07 10:53:27,151 - INFO - URL在白名单中: CCTV8, http://183.215.134.239:19901/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0
+2026-12-07 10:53:27,151 - INFO - URL在白名单中: CCTV8, http://124.165.251.82:85/tsfile/live/0008_1.m3u8?key=txiptv&playlive=1&authid=0
+2026-12-07 10:53:27,151 - INFO - URL在黑名单中: CCTV8, http://tvbox6.icu/tv/migu.php?id=cctv8
+2026-12-07 10:53:27,151 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:53:27,188 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:53:27,262 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:53:27,287 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:53:27,332 - INFO - URL检查完成
+2026-12-07 10:53:27,343 - INFO - 开始检查URL
+2026-12-07 10:53:27,485 - INFO - URL在黑名单中: CCTV9, https://migu.188766.xyz/?migutoken=e25de42a224e642a3594b1e93cf3ed1b&id=CCTV9&type=yy
+2026-12-07 10:53:27,485 - INFO - URL在黑名单中: CCTV9, https://migu.188766.xyz/?migutoken=9152adb8c108dfd57350f0155411384d&id=CCTV9&type=yy
+2026-12-07 10:53:27,485 - INFO - URL在黑名单中: CCTV9, http://tvbox6.icu/tv/migu.php?id=cctv9
+2026-12-07 10:53:27,485 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:53:27,522 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:53:27,596 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:53:27,621 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:53:27,666 - INFO - URL检查完成
+2026-12-07 10:53:27,677 - INFO - 开始检查URL
+2026-12-07 10:53:27,821 - INFO - URL在黑名单中: CCTV10, https://migu.188766.xyz/?migutoken=8b89795de1cc74318bf5c6293a4d6fa0&id=CCTV10&type=yy
+2026-12-07 10:53:27,821 - INFO - URL在黑名单中: CCTV10, https://migu.188766.xyz/?migutoken=a6ea9919efff70e8b58dbf6352764b65&id=CCTV10&type=yy
+2026-12-07 10:53:27,821 - INFO - URL在黑名单中: CCTV10, http://43.251.226.89:8080/play/11.m3u8
+2026-12-07 10:53:27,821 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:53:27,860 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:53:27,935 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:53:27,961 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:53:28,006 - INFO - URL检查完成
+2026-12-07 10:53:28,018 - INFO - 开始检查URL
+2026-12-07 10:53:28,162 - INFO - URL在黑名单中: CCTV11, https://migu.188766.xyz/?migutoken=928b715caf282de3d57af8064343951d&id=CCTV11&type=yy
+2026-12-07 10:53:28,162 - INFO - URL在黑名单中: CCTV11, http://tvbox6.icu/tv/migu.php?id=cctv11
+2026-12-07 10:53:28,162 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:53:28,200 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:53:28,274 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:53:28,300 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:53:28,345 - INFO - URL检查完成
+2026-12-07 10:53:28,356 - INFO - 开始检查URL
+2026-12-07 10:53:28,500 - INFO - URL在黑名单中: CCTV12, https://migu.188766.xyz/?migutoken=ed40b34faedf6d9fa8120a05c837f693&id=CCTV12&type=yy
+2026-12-07 10:53:28,500 - INFO - URL在白名单中: CCTV12, http://124.165.251.82:85/tsfile/live/0012_1.m3u8?key=txiptv&playlive=1&authid=0
+2026-12-07 10:53:28,500 - INFO - URL在黑名单中: CCTV12, http://tvbox6.icu/tv/migu.php?id=cctv12
+2026-12-07 10:53:28,500 - INFO - URL在白名单中: CCTV12, http://112.27.235.94:8000/hls/13/index.m3u8
+2026-12-07 10:53:28,500 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:53:28,538 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:53:28,612 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:53:28,638 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:53:28,683 - INFO - URL检查完成
+2026-12-07 10:53:28,696 - INFO - 开始检查URL
+2026-12-07 10:53:28,839 - INFO - URL在黑名单中: CCTV13, https://migu.188766.xyz/?migutoken=f2da258e6735fdb1f0c223b11149efa1&id=CCTV13&type=yy
+2026-12-07 10:53:28,840 - INFO - URL在黑名单中: CCTV13, https://migu.188766.xyz/?migutoken=18533d4d908fc58c106315210042a966&id=CCTV13&type=yy
+2026-12-07 10:53:28,840 - INFO - URL在白名单中: CCTV13, https://event.pull.hebtv.com/jishi/cp1.m3u8
+2026-12-07 10:53:28,840 - INFO - URL在白名单中: CCTV13, http://ali-m-l.cztv.com/channels/lantian/channel21/1080p.m3u8
+2026-12-07 10:53:28,840 - INFO - URL在黑名单中: CCTV13, http://tvbox6.icu/tv/migu.php?id=cctv13
+2026-12-07 10:53:28,840 - INFO - URL在黑名单中: CCTV13, https://t.freetv.fun/live/cctv13-21.m3u8
+2026-12-07 10:53:28,840 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:53:28,877 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:53:28,952 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:53:28,978 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:53:29,023 - INFO - URL检查完成
+2026-12-07 10:53:29,035 - INFO - 开始检查URL
+2026-12-07 10:53:29,179 - INFO - URL在黑名单中: CCTV14, https://migu.188766.xyz/?migutoken=fad1feedb99d17fc8ec110df724186d3&id=CCTV14&type=yy
+2026-12-07 10:53:29,179 - INFO - URL在黑名单中: CCTV14, https://migu.188766.xyz/?migutoken=feb129122007256f7d5c543638f3c2bb&id=CCTV14&type=yy
+2026-12-07 10:53:29,179 - INFO - URL在白名单中: CCTV14, https://event.pull.hebtv.com/jishi/cp2.m3u8
+2026-12-07 10:53:29,179 - INFO - URL在黑名单中: CCTV14, http://tvbox6.icu/tv/migu.php?id=cctv14
+2026-12-07 10:53:29,179 - INFO - URL在黑名单中: CCTV14, http://43.251.226.89:8080/play/15.m3u8
+2026-12-07 10:53:29,179 - INFO - URL在白名单中: CCTV14, http://112.27.235.94:8000/hls/15/index.m3u8
+2026-12-07 10:53:29,179 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:53:29,217 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:53:29,293 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:53:29,318 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:53:29,364 - INFO - URL检查完成
+2026-12-07 10:53:29,376 - INFO - 开始检查URL
+2026-12-07 10:53:29,520 - INFO - URL在黑名单中: CCTV15, https://migu.188766.xyz/?migutoken=0d9a225defe44aff2149561898573a77&id=CCTV15&type=yy
+2026-12-07 10:53:29,520 - INFO - URL在黑名单中: CCTV15, http://43.251.226.89:8080/play/16.m3u8
+2026-12-07 10:53:29,520 - INFO - URL在黑名单中: CCTV15, http://tvbox6.icu/tv/migu.php?id=cctv15
+2026-12-07 10:53:29,520 - INFO - URL在白名单中: CCTV15, http://120.76.248.139/live/bfgd/4200000133.m3u8
+2026-12-07 10:53:29,520 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:53:29,557 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:53:29,632 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:53:29,657 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:53:29,702 - INFO - URL检查完成
+2026-12-07 10:53:29,714 - INFO - 开始检查URL
+2026-12-07 10:53:29,859 - INFO - URL在白名单中: CCTV16, http://39.152.103.17:8089/tsfile/live/1015_1.m3u8
+2026-12-07 10:53:29,859 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:53:29,896 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:53:29,971 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:53:29,996 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:53:30,042 - INFO - URL检查完成
+2026-12-07 10:53:30,053 - INFO - 开始检查URL
+2026-12-07 10:53:30,197 - INFO - URL在黑名单中: CCTV17, https://migu.188766.xyz/?migutoken=2f35c22bcc0bf8ec4d5df35fda777766&id=CCTV17&type=yy
+2026-12-07 10:53:30,197 - INFO - URL在黑名单中: CCTV17, https://migu.188766.xyz/?migutoken=2d1bdb0dad80b47e7c90052c3df56b35&id=CCTV17&type=yy
+2026-12-07 10:53:30,197 - INFO - URL在黑名单中: CCTV17, http://tvbox6.icu/tv/migu.php?id=cctv17
+2026-12-07 10:53:30,197 - INFO - URL在白名单中: CCTV17, http://120.76.248.139/live/bfgd/4200000204.m3u8
+2026-12-07 10:53:30,197 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:53:30,235 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:53:30,309 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:53:30,334 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:53:30,379 - INFO - URL检查完成
+2026-12-07 10:53:30,391 - INFO - 开始检查URL
+2026-12-07 10:53:30,532 - INFO - URL在黑名单中: CCTV-1综合, https://tv.iill.top/migu/cctv1
+2026-12-07 10:53:30,532 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:53:30,569 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:53:30,642 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:53:30,667 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:53:30,712 - INFO - URL检查完成
+2026-12-07 10:53:30,724 - INFO - 开始检查URL
+2026-12-07 10:53:30,868 - INFO - URL在黑名单中: CCTV-2财经, https://tv.iill.top/migu/cctv2
+2026-12-07 10:53:30,868 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:53:30,906 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:53:30,980 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:53:31,006 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:53:31,051 - INFO - URL检查完成
+2026-12-07 10:53:31,063 - INFO - 开始检查URL
+2026-12-07 10:53:31,207 - INFO - URL在白名单中: CCTV-3综艺, https://tv.iill.top/migu/cctv3
+2026-12-07 10:53:31,207 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:53:31,244 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:53:31,320 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:53:31,345 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:53:31,390 - INFO - URL检查完成
+2026-12-07 10:53:31,402 - INFO - 开始检查URL
+2026-12-07 10:53:31,545 - INFO - URL在白名单中: CCTV-4中文国际, https://tv.iill.top/migu/cctv4
+2026-12-07 10:53:31,546 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:53:31,583 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:53:31,657 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:53:31,683 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:53:31,728 - INFO - URL检查完成
+2026-12-07 10:53:31,739 - INFO - 开始检查URL
+2026-12-07 10:53:31,882 - INFO - URL在黑名单中: CCTV-5体育, https://tv.iill.top/migu/cctv5
+2026-12-07 10:53:31,882 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:53:31,919 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:53:31,994 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:53:32,020 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:53:32,065 - INFO - URL检查完成
+2026-12-07 10:53:32,077 - INFO - 开始检查URL
+2026-12-07 10:53:32,220 - INFO - URL在黑名单中: CCTV-5+体育赛事, https://tv.iill.top/migu/cctv5p
+2026-12-07 10:53:32,220 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:53:32,258 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:53:32,333 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:53:32,358 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:53:32,403 - INFO - URL检查完成
+2026-12-07 10:53:32,415 - INFO - 开始检查URL
+2026-12-07 10:53:32,558 - INFO - URL在黑名单中: CCTV-6电影, https://tv.iill.top/migu/cctv6
+2026-12-07 10:53:32,558 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:53:32,596 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:53:32,670 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:53:32,695 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:53:32,741 - INFO - URL检查完成
+2026-12-07 10:53:32,752 - INFO - 开始检查URL
+2026-12-07 10:53:32,895 - INFO - URL在白名单中: CCTV-7国防军事, https://tv.iill.top/migu/cctv7
+2026-12-07 10:53:32,895 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:53:32,932 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:53:33,005 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:53:33,030 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:53:33,075 - INFO - URL检查完成
+2026-12-07 10:53:33,085 - INFO - 开始检查URL
+2026-12-07 10:53:33,227 - INFO - URL在白名单中: CCTV-8电视剧, https://tv.iill.top/migu/cctv8
+2026-12-07 10:53:33,227 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:53:33,264 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:53:33,339 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:53:33,364 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:53:33,409 - INFO - URL检查完成
+2026-12-07 10:53:33,420 - INFO - 开始检查URL
+2026-12-07 10:53:33,563 - INFO - URL在白名单中: CCTV-9纪录, https://tv.iill.top/migu/cctv9
+2026-12-07 10:53:33,563 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:53:33,600 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:53:33,675 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:53:33,700 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:53:33,746 - INFO - URL检查完成
+2026-12-07 10:53:33,757 - INFO - 开始检查URL
+2026-12-07 10:53:33,899 - INFO - URL在白名单中: CCTV-10科教, https://tv.iill.top/migu/cctv10
+2026-12-07 10:53:33,899 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:53:33,936 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:53:34,010 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:53:34,035 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:53:34,080 - INFO - URL检查完成
+2026-12-07 10:53:34,091 - INFO - 开始检查URL
+2026-12-07 10:53:34,233 - INFO - URL在黑名单中: CCTV-11戏曲, https://tv.iill.top/migu/cctv11
+2026-12-07 10:53:34,233 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:53:34,271 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:53:34,345 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:53:34,370 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:53:34,415 - INFO - URL检查完成
+2026-12-07 10:53:34,426 - INFO - 开始检查URL
+2026-12-07 10:53:34,568 - INFO - URL在白名单中: CCTV-12社会与法, https://tv.iill.top/migu/cctv12
+2026-12-07 10:53:34,568 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:53:34,605 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:53:34,679 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:53:34,704 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:53:34,749 - INFO - URL检查完成
+2026-12-07 10:53:34,760 - INFO - 开始检查URL
+2026-12-07 10:53:34,902 - INFO - URL在白名单中: CCTV-13新闻, https://tv.iill.top/migu/cctv13
+2026-12-07 10:53:34,902 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:53:34,940 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:53:35,014 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:53:35,040 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:53:35,086 - INFO - URL检查完成
+2026-12-07 10:53:35,098 - INFO - 开始检查URL
+2026-12-07 10:53:35,243 - INFO - URL在黑名单中: CCTV-14少儿, https://tv.iill.top/migu/cctv14
+2026-12-07 10:53:35,243 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:53:35,280 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:53:35,355 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:53:35,381 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:53:35,426 - INFO - URL检查完成
+2026-12-07 10:53:35,437 - INFO - 开始检查URL
+2026-12-07 10:53:35,581 - INFO - URL在黑名单中: CCTV-15音乐, https://tv.iill.top/migu/cctv15
+2026-12-07 10:53:35,581 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:53:35,618 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:53:35,695 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:53:35,721 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:53:35,767 - INFO - URL检查完成
+2026-12-07 10:53:35,778 - INFO - 开始检查URL
+2026-12-07 10:53:35,922 - INFO - URL在白名单中: CCTV-17农业农村, https://tv.iill.top/migu/cctv17
+2026-12-07 10:53:35,922 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:53:35,960 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:53:36,036 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:53:36,061 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:53:36,107 - INFO - URL检查完成
+2026-12-07 10:53:36,120 - INFO - 开始检查URL
+2026-12-07 10:53:36,264 - INFO - URL在黑名单中: 湖南卫视, https://migu.188766.xyz/?migutoken=ae73ef66bd109f114cf569d2220a3797&id=hnws&type=sz
+2026-12-07 10:53:36,265 - INFO - URL在黑名单中: 湖南卫视, https://migu.188766.xyz/?migutoken=3ea0edb779e16d47b7c19af71f68b8d6&id=hnws&type=sz
+2026-12-07 10:53:36,265 - INFO - URL在白名单中: 湖南卫视, http://61.163.181.78:85/tsfile/live/1045_1.m3u8?key=txiptv&playlive=1&authid=0
+2026-12-07 10:53:36,265 - INFO - URL在黑名单中: 湖南卫视, http://tvbox6.icu/tv/migu.php?id=hunws
+2026-12-07 10:53:36,265 - INFO - URL在白名单中: 湖南卫视, http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/Y2RuZXhfaWQ9YWxfaGxzX2xkdnQmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
+2026-12-07 10:53:36,265 - INFO - URL在白名单中: 湖南卫视, http://hlsal-ldvt.qing.mgtv.com/nn_live/nn_x64/dWlwPTEyNy4wLjAuMSZ1aWQ9cWluZy1jbXMmbm5fdGltZXpvbmU9OCZjZG5leF9pZD1hbF9obHNfbGR2dCZ1dWlkPTliODY4NmU5ZTM2YzYwMmMmZT02OTE0NjA0JnY9MSZpZD1ITldTWkdTVCZzPTcwN2RiYTc2YzJjNmJmMTQ4MmUyZGYzOWU2NWM3YWFi/HNWSZGST.m3u8
+2026-12-07 10:53:36,265 - INFO - URL在白名单中: 湖南卫视, http://183.215.134.239:19901/tsfile/live/0128_1.m3u8?key=txiptv&playlive=1&authid=0
+2026-12-07 10:53:36,265 - INFO - URL在黑名单中: 湖南卫视, https://t.freetv.fun/live/hu-nan-wei-shi-13.m3u8
+2026-12-07 10:53:36,265 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:53:36,303 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:53:36,378 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:53:36,404 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:53:36,449 - INFO - URL检查完成
+2026-12-07 10:53:36,461 - INFO - 开始检查URL
+2026-12-07 10:53:36,606 - INFO - URL在黑名单中: 浙江卫视, https://migu.188766.xyz/?migutoken=59e99918a255463297aa2b79d8c52ff6&id=%E6%B5%99%E6%B1%9F%E5%8D%AB%E8%A7%86&pp=1
+2026-12-07 10:53:36,606 - INFO - URL在白名单中: 浙江卫视, https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8
+2026-12-07 10:53:36,606 - INFO - URL在黑名单中: 浙江卫视, https://migu.188766.xyz/?migutoken=1e4b588eba92db60c24f8d458cf44f79&id=%E6%B5%99%E6%B1%9F%E5%8D%AB%E8%A7%86&pp=1
+2026-12-07 10:53:36,606 - INFO - URL在白名单中: 浙江卫视, http://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8
+2026-12-07 10:53:36,606 - INFO - URL在白名单中: 浙江卫视, http://ali-xwl.cztv.com/live/channel011080Plxw.m3u8
+2026-12-07 10:53:36,606 - INFO - URL在白名单中: 浙江卫视, https://play-qukan.cztv.com/live/1746687519046362.m3u8
+2026-12-07 10:53:36,606 - INFO - URL在白名单中: 浙江卫视, https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8
+2026-12-07 10:53:36,607 - INFO - URL在白名单中: 浙江卫视, https://ali-m-l.cztv.com/channels/lantian/channel001/1080p.m3u8?
+2026-12-07 10:53:36,607 - INFO - URL在白名单中: 浙江卫视, http://183.215.134.239:19901/tsfile/live/0124_1.m3u8?key=txiptv&playlive=1&authid=0
+2026-12-07 10:53:36,607 - INFO - URL在白名单中: 浙江卫视, http://ali-m-l.cztv.com:80/channels/lantian/channel001/1080p.m3u8
+2026-12-07 10:53:36,607 - INFO - URL在白名单中: 浙江卫视, http://183.215.134.239:19901/tsfile/live/0124_1.m3u8?key=txiptv&playlive=1&authid=0
+2026-12-07 10:53:36,607 - INFO - URL在白名单中: 浙江卫视, http://ali-m-l.cztv.com/channels/lantian/channel01/1080p.m3u8
+2026-12-07 10:53:36,607 - INFO - URL在白名单中: 浙江卫视, http://ali-m-l.cztv.com/channels/lantian/channel01/1080p.m3u8
+2026-12-07 10:53:36,607 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:53:36,645 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:53:36,721 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:53:36,746 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:53:36,792 - INFO - URL检查完成
+2026-12-07 10:53:36,803 - INFO - 开始检查URL
+2026-12-07 10:53:36,949 - INFO - URL在黑名单中: 东方卫视, https://migu.188766.xyz/?migutoken=ee72e71131bb44ca0cb5afb0de13fed4&id=%E4%B8%9C%E6%96%B9%E5%8D%AB%E8%A7%86&type=yy
+2026-12-07 10:53:36,949 - INFO - URL在黑名单中: 东方卫视, https://migu.188766.xyz/?migutoken=b4f30afa875eb7c3050026c2f5668021&id=%E4%B8%9C%E6%96%B9%E5%8D%AB%E8%A7%86&type=yy
+2026-12-07 10:53:36,949 - INFO - URL在黑名单中: 东方卫视, https://tv.iill.top/migu/dfws
+2026-12-07 10:53:36,949 - INFO - URL在白名单中: 东方卫视, http://bp-resource-dfl.bestv.cn/155/3/video.m3u8
+2026-12-07 10:53:36,949 - INFO - URL在黑名单中: 东方卫视, http://tvbox6.icu/tv/migu.php?id=dfws
+2026-12-07 10:53:36,949 - INFO - URL在白名单中: 东方卫视, http://183.215.134.239:19901/tsfile/live/0107_1.m3u8?key=txiptv&playlive=1&authid=0
+2026-12-07 10:53:36,949 - INFO - URL在白名单中: 东方卫视, http://112.27.235.94:8000/hls/28/index.m3u8
+2026-12-07 10:53:36,949 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:53:36,987 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:53:37,063 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:53:37,088 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:53:37,134 - INFO - URL检查完成
+2026-12-07 10:53:37,146 - INFO - 开始检查URL
+2026-12-07 10:53:37,290 - INFO - URL在白名单中: 北京卫视, http://112.27.235.94:8000/hls/27/index.m3u8
+2026-12-07 10:53:37,290 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:53:37,327 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:53:37,401 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:53:37,426 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:53:37,471 - INFO - URL检查完成
+2026-12-07 10:53:37,481 - INFO - 开始检查URL
+2026-12-07 10:53:37,624 - INFO - URL在黑名单中: 江苏卫视, https://migu.188766.xyz/?migutoken=32b6e40243e3018caba1eece9824470d&id=%E6%B1%9F%E8%8B%8F%E5%8D%AB%E8%A7%86&type=yy
+2026-12-07 10:53:37,624 - INFO - URL在黑名单中: 江苏卫视, https://migu.188766.xyz/?migutoken=23acff0ff0ecaef3d340a1a4e7d9ef67&id=%E6%B1%9F%E8%8B%8F%E5%8D%AB%E8%A7%86&type=yy
+2026-12-07 10:53:37,624 - INFO - URL在白名单中: 江苏卫视, https://tv.iill.top/migu/jsws
+2026-12-07 10:53:37,624 - INFO - URL在黑名单中: 江苏卫视, http://tvbox6.icu/tv/migu.php?id=jsws
+2026-12-07 10:53:37,624 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:53:37,661 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:53:37,736 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:53:37,761 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:53:37,807 - INFO - URL检查完成
+2026-12-07 10:53:37,818 - INFO - 开始检查URL
+2026-12-07 10:53:37,964 - INFO - URL在黑名单中: 重庆卫视, http://tvbox6.icu/tv/migu.php?id=cqws
+2026-12-07 10:53:37,964 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:53:38,001 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:53:38,076 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:53:38,102 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:53:38,147 - INFO - URL检查完成
+2026-12-07 10:53:38,159 - INFO - 开始检查URL
+2026-12-07 10:53:38,303 - INFO - URL在白名单中: 东南卫视, http://live.zohi.tv/video/s10001-fztv-3/index.m3u8
+2026-12-07 10:53:38,303 - INFO - URL在白名单中: 东南卫视, http://120.76.248.139/live/bfgd/4200000483.m3u8
+2026-12-07 10:53:38,303 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:53:38,340 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:53:38,414 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:53:38,439 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:53:38,486 - INFO - URL检查完成
+2026-12-07 10:53:38,497 - INFO - 开始检查URL
+2026-12-07 10:53:38,641 - INFO - URL在白名单中: 深圳卫视, http://112.27.235.94:8000/hls/33/index.m3u8
+2026-12-07 10:53:38,641 - INFO - URL在白名单中: 深圳卫视, http://183.215.134.239:19901/tsfile/live/0126_1.m3u8?key=txiptv&playlive=1&authid=0
+2026-12-07 10:53:38,641 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:53:38,679 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:53:38,754 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:53:38,779 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:53:38,824 - INFO - URL检查完成
+2026-12-07 10:53:38,835 - INFO - 开始检查URL
+2026-12-07 10:53:38,979 - INFO - URL在黑名单中: 广东卫视, https://migu.188766.xyz/?migutoken=57a4d59310e507a243a9e1faa1d7c83e&id=%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%86&type=yy
+2026-12-07 10:53:38,979 - INFO - URL在黑名单中: 广东卫视, https://migu.188766.xyz/?migutoken=6f089ea86b898d859145b20935c97f9a&id=%E5%B9%BF%E4%B8%9C%E5%8D%AB%E8%A7%86&type=yy
+2026-12-07 10:53:38,979 - INFO - URL在黑名单中: 广东卫视, http://tvbox6.icu/tv/migu.php?id=gdws
+2026-12-07 10:53:38,979 - INFO - URL在白名单中: 广东卫视, http://183.215.134.239:19901/tsfile/live/0125_1.m3u8?key=txiptv&playlive=1&authid=0
+2026-12-07 10:53:38,979 - INFO - URL在白名单中: 广东卫视, http://183.215.134.239:19901/tsfile/live/0125_1.m3u8?key=txiptv&playlive=1&authid=0
+2026-12-07 10:53:38,979 - INFO - URL在白名单中: 广东卫视, http://222.169.85.8:9901/tsfile/live/0125_1.m3u8?key=txiptv&playlive=1&authid=0
+2026-12-07 10:53:38,979 - INFO - URL在黑名单中: 广东卫视, http://hlsztemgsplive.miguvideo.com:8080/ws_w/2018/gdws/gdws711/1000/index.m3u8?msisdn=20260209040208b7fdef1503cd41b3a15efc83c4616146&mdspid=&spid=699054&netType=0&sid=2202428795&pid=2028597139&timestamp=20260209040208&Channel_ID=0116_2600000900-99000-201600010010027&ProgramID=608831231&ParentNodeID=-99&assertID=2202428795&client_ip=218.28.233.106&SecurityKey=20260209040208&promotionId=&mvid=2202428795&mcid=500020&playurlVersion=WX-A1-9.1.1.3-RELEASE&userid=&jmhm=&videocodec=h264&appCode=miguvideo_android&bean=mgspad&tid=android&conFee=0&encrypt=a52d374097b5f15c689423533a043ba9
+2026-12-07 10:53:38,979 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:53:39,016 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:53:39,091 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:53:39,117 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:53:39,162 - INFO - URL检查完成
+2026-12-07 10:53:39,174 - INFO - 开始检查URL
+2026-12-07 10:53:39,318 - INFO - URL在黑名单中: 广西卫视, http://tvbox6.icu/tv/migu.php?id=gxws
+2026-12-07 10:53:39,318 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:53:39,355 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:53:39,431 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:53:39,456 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:53:39,502 - INFO - URL检查完成
+2026-12-07 10:53:39,514 - INFO - 开始检查URL
+2026-12-07 10:53:39,659 - INFO - URL在黑名单中: 甘肃卫视, http://tvbox6.icu/tv/migu.php?id=gsws
+2026-12-07 10:53:39,659 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:53:39,697 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:53:39,772 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:53:39,798 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:53:39,844 - INFO - URL检查完成
+2026-12-07 10:53:39,856 - INFO - 开始检查URL
+2026-12-07 10:53:40,002 - INFO - URL在黑名单中: 贵州卫视, http://tvbox6.icu/tv/migu.php?id=gzws
+2026-12-07 10:53:40,002 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:53:40,041 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:53:40,118 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:53:40,144 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:53:40,191 - INFO - URL检查完成
+2026-12-07 10:53:40,203 - INFO - 开始检查URL
+2026-12-07 10:53:40,350 - INFO - URL在白名单中: 河北卫视, http://120.76.248.139/live/bfgd/4200000108.m3u8
+2026-12-07 10:53:40,351 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:53:40,389 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:53:40,466 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:53:40,491 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:53:40,537 - INFO - URL检查完成
+2026-12-07 10:53:40,549 - INFO - 开始检查URL
+2026-12-07 10:53:40,695 - INFO - URL在黑名单中: 河南卫视, https://migu.188766.xyz/?migutoken=5c56f9fe9f7d7cefdf261569960c940b&id=%E6%B2%B3%E5%8D%97%E5%8D%AB%E8%A7%86%E9%AB%98%E6%B8%85&type=yy
+2026-12-07 10:53:40,696 - INFO - URL在黑名单中: 河南卫视, https://migu.188766.xyz/?migutoken=28652f0b3fb8db15e81f1b23084b9edf&id=%E6%B2%B3%E5%8D%97%E5%8D%AB%E8%A7%86&type=yy
+2026-12-07 10:53:40,696 - INFO - URL在黑名单中: 河南卫视, http://tvpull.dxhmt.cn:9081/tv/11425-1.m3u8
+2026-12-07 10:53:40,696 - INFO - URL在黑名单中: 河南卫视, http://tvbox6.icu/tv/migu.php?id=hnws
+2026-12-07 10:53:40,696 - INFO - URL在白名单中: 河南卫视, http://1.94.31.214/php/hntv.php?id=hnws
+2026-12-07 10:53:40,696 - INFO - URL在黑名单中: 河南卫视, https://t.freetv.fun/live/he-nan-wei-shi-13.php
+2026-12-07 10:53:40,696 - INFO - URL在黑名单中: 河南卫视, http://tvcdn.stream3.hndt.com/tv/65c4a6d5017e1000b2b6ea2500000000_transios/playlist.m3u8?wsSecret=88295ad4c23801b4db8f2e9c29bc4789&wsTime=1770595078
+2026-12-07 10:53:40,696 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:53:40,734 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:53:40,809 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:53:40,835 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:53:40,880 - INFO - URL检查完成
+2026-12-07 10:53:40,892 - INFO - 开始检查URL
+2026-12-07 10:53:41,036 - INFO - URL在白名单中: 黑龙江卫视, http://120.76.248.139/live/bfgd/4200000095.m3u8
+2026-12-07 10:53:41,036 - INFO - URL在白名单中: 黑龙江卫视, http://112.27.235.94:8000/hls/48/index.m3u8
+2026-12-07 10:53:41,036 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:53:41,074 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:53:41,152 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:53:41,178 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:53:41,224 - INFO - URL检查完成
+2026-12-07 10:53:41,236 - INFO - 开始检查URL
+2026-12-07 10:53:41,382 - INFO - URL在黑名单中: 湖北卫视, https://migu.188766.xyz/?migutoken=288b192300b89db840e4c9928a5de8b4&id=%E6%B9%96%E5%8C%97%E5%8D%AB%E8%A7%86&type=yy
+2026-12-07 10:53:41,382 - INFO - URL在黑名单中: 湖北卫视, https://migu.188766.xyz/?migutoken=8406a166fcb56b8ddf84e2efc0a5db82&id=%E6%B9%96%E5%8C%97%E5%8D%AB%E8%A7%86&type=yy
+2026-12-07 10:53:41,382 - INFO - URL在黑名单中: 湖北卫视, http://tvbox6.icu/tv/migu.php?id=hubws
+2026-12-07 10:53:41,382 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:53:41,421 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:53:41,497 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:53:41,523 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:53:41,569 - INFO - URL检查完成
+2026-12-07 10:53:41,581 - INFO - 开始检查URL
+2026-12-07 10:53:41,726 - INFO - URL在黑名单中: 江西卫视, https://migu.188766.xyz/?migutoken=8e7e43f88dc06a1f0d9667b237b7c60e&id=%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86&type=yy
+2026-12-07 10:53:41,726 - INFO - URL在黑名单中: 江西卫视, https://migu.188766.xyz/?migutoken=8e783e5cf54c7552bb4c7aecbeae7d40&id=%E6%B1%9F%E8%A5%BF%E5%8D%AB%E8%A7%86&type=yy
+2026-12-07 10:53:41,726 - INFO - URL在黑名单中: 江西卫视, http://tvbox6.icu/tv/migu.php?id=jxws
+2026-12-07 10:53:41,727 - INFO - URL在白名单中: 江西卫视, http://183.215.134.239:19901/tsfile/live/0138_1.m3u8?key=txiptv&playlive=1&authid=0
+2026-12-07 10:53:41,727 - INFO - URL在白名单中: 江西卫视, http://183.215.134.239:19901/tsfile/live/0138_1.m3u8?key=txiptv&playlive=1&authid=0
+2026-12-07 10:53:41,727 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:53:41,765 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:53:41,841 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:53:41,867 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:53:41,913 - INFO - URL检查完成
+2026-12-07 10:53:41,925 - INFO - 开始检查URL
+2026-12-07 10:53:42,072 - INFO - URL在黑名单中: 吉林卫视, https://migu.188766.xyz/?migutoken=51534e92696fee1c1f11a88f42af3e2d&id=%E5%90%89%E6%9E%97%E5%8D%AB%E8%A7%86&type=yy
+2026-12-07 10:53:42,072 - INFO - URL在黑名单中: 吉林卫视, http://tvbox6.icu/tv/migu.php?id=jlws
+2026-12-07 10:53:42,072 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:53:42,110 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:53:42,186 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:53:42,212 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:53:42,258 - INFO - URL检查完成
+2026-12-07 10:53:42,270 - INFO - 开始检查URL
+2026-12-07 10:53:42,415 - INFO - URL在黑名单中: 内蒙古卫视, https://migu.188766.xyz/?migutoken=df2081409752001dae3bff9d4c3ecd73&id=%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%AB%E8%A7%86&pp=1
+2026-12-07 10:53:42,415 - INFO - URL在黑名单中: 内蒙古卫视, https://migu.188766.xyz/?migutoken=b5858e0646147a6473f2d100c4c3eb88&id=%E5%86%85%E8%92%99%E5%8F%A4%E5%8D%AB%E8%A7%86&pp=1
+2026-12-07 10:53:42,415 - INFO - URL在黑名单中: 内蒙古卫视, http://tvbox6.icu/tv/migu.php?id=nmws
+2026-12-07 10:53:42,415 - INFO - URL在白名单中: 内蒙古卫视, https://ali-m-l.cztv.com/channels/lantian/channel007/1080p.m3u8
+2026-12-07 10:53:42,415 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:53:42,453 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:53:42,530 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:53:42,555 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:53:42,602 - INFO - URL检查完成
+2026-12-07 10:53:42,614 - INFO - 开始检查URL
+2026-12-07 10:53:42,760 - INFO - URL在黑名单中: 辽宁卫视, https://migu.188766.xyz/?migutoken=ab330788c285a4cf92446a7e0a05fcc2&id=%E8%BE%BD%E5%AE%81%E5%8D%AB%E8%A7%86&type=yy
+2026-12-07 10:53:42,760 - INFO - URL在黑名单中: 辽宁卫视, http://43.251.226.89:8080/play/41.m3u8
+2026-12-07 10:53:42,760 - INFO - URL在黑名单中: 辽宁卫视, http://tvbox6.icu/tv/migu.php?id=lnws
+2026-12-07 10:53:42,760 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:53:42,799 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:53:42,877 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:53:42,904 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:53:42,950 - INFO - URL检查完成
+2026-12-07 10:53:42,962 - INFO - 开始检查URL
+2026-12-07 10:53:43,108 - INFO - URL在黑名单中: 宁夏卫视, http://43.251.226.89:8080/play/54.m3u8
+2026-12-07 10:53:43,108 - INFO - URL在黑名单中: 宁夏卫视, http://tvbox6.icu/tv/migu.php?id=nxws
+2026-12-07 10:53:43,108 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:53:43,146 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:53:43,223 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:53:43,248 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:53:43,295 - INFO - URL检查完成
+2026-12-07 10:53:43,308 - INFO - 开始检查URL
+2026-12-07 10:53:43,455 - INFO - URL在黑名单中: 青海卫视, https://migu.188766.xyz/?migutoken=055934c46e0598815d09fce07b763bd0&id=%E9%9D%92%E6%B5%B7%E5%8D%AB%E8%A7%86&type=yy
+2026-12-07 10:53:43,455 - INFO - URL在黑名单中: 青海卫视, http://43.251.226.89:8080/play/48.m3u8
+2026-12-07 10:53:43,455 - INFO - URL在白名单中: 青海卫视, http://120.76.248.139/live/bfgd/4200000111.m3u8
+2026-12-07 10:53:43,455 - INFO - URL在黑名单中: 青海卫视, http://tvbox6.icu/tv/migu.php?id=qhws
+2026-12-07 10:53:43,455 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:53:43,493 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:53:43,570 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:53:43,596 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:53:43,643 - INFO - URL检查完成
+2026-12-07 10:53:43,655 - INFO - 开始检查URL
+2026-12-07 10:53:43,800 - INFO - URL在白名单中: 山东卫视, http://120.76.248.139/live/bfgd/4200000099.m3u8
+2026-12-07 10:53:43,800 - INFO - URL在黑名单中: 山东卫视, http://tvbox6.icu/tv/migu.php?id=sdws
+2026-12-07 10:53:43,801 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:53:43,838 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:53:43,914 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:53:43,940 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:53:43,986 - INFO - URL检查完成
+2026-12-07 10:53:43,998 - INFO - 开始检查URL
+2026-12-07 10:53:44,144 - INFO - URL在白名单中: 天津卫视, http://112.27.235.94:8000/hls/42/index.m3u8
+2026-12-07 10:53:44,145 - INFO - URL在白名单中: 天津卫视, http://222.169.85.8:9901/tsfile/live/0135_1.m3u8?key=txiptv&playlive=1&authid=0
+2026-12-07 10:53:44,145 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:53:44,183 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:53:44,261 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:53:44,287 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:53:44,334 - INFO - URL检查完成
+2026-12-07 10:53:44,346 - INFO - 开始检查URL
+2026-12-07 10:53:44,492 - INFO - URL在黑名单中: 海南卫视, https://migu.188766.xyz/?migutoken=14faabef39292696f0a771e42955d81a&id=hn_hnws&type=sz
+2026-12-07 10:53:44,492 - INFO - URL在黑名单中: 海南卫视, https://migu.188766.xyz/?migutoken=9e2e9770c38fd57761d105d3603a9ed1&id=%E6%B5%B7%E5%8D%97%E5%8D%AB%E8%A7%86&type=yy
+2026-12-07 10:53:44,492 - INFO - URL在黑名单中: 海南卫视, http://nn.7x9d.cn/地方台8563/海南.php?id=hnws
+2026-12-07 10:53:44,492 - INFO - URL在白名单中: 海南卫视, http://nn.7x9d.cn/地方台8563/海南.php?id=hnws&?key=txiptv
+2026-12-07 10:53:44,492 - INFO - URL在白名单中: 海南卫视, http://120.76.248.139/live/bfgd/4200000473.m3u8
+2026-12-07 10:53:44,492 - INFO - URL在白名单中: 海南卫视, http://111.221.137.234:44330/tsfile/live/0117_1.m3u8?key=txiptv&playlive=0&authid=0
+2026-12-07 10:53:44,492 - INFO - URL在黑名单中: 海南卫视, http://tvbox6.icu/tv/migu.php?id=hinws
+2026-12-07 10:53:44,492 - INFO - URL在白名单中: 海南卫视, http://39.152.103.17:8089/tsfile/live/1046_1.m3u8
+2026-12-07 10:53:44,492 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:53:44,531 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:53:44,608 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:53:44,634 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:53:44,680 - INFO - URL检查完成
+2026-12-07 10:53:44,692 - INFO - 开始检查URL
+2026-12-07 10:53:44,838 - INFO - URL在黑名单中: 新疆卫视, http://tvbox6.icu/tv/migu.php?id=xjws
+2026-12-07 10:53:44,839 - INFO - URL在白名单中: 新疆卫视, http://218.84.12.186:8001/hls/main/playlist.m3u8?zxinjd;http://218.84.12.186:8001/hls/main/playlist.m3u8zxinjd
+2026-12-07 10:53:44,839 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:53:44,877 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:53:44,955 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:53:44,981 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:53:45,029 - INFO - URL检查完成
+2026-12-07 10:53:45,041 - INFO - 开始检查URL
+2026-12-07 10:53:45,188 - INFO - URL在黑名单中: 云南卫视, http://tvbox6.icu/tv/migu.php?id=ynws
+2026-12-07 10:53:45,188 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:53:45,226 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:53:45,303 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:53:45,329 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:53:45,375 - INFO - URL检查完成
+2026-12-07 10:53:45,387 - INFO - 开始检查URL
+2026-12-07 10:53:45,533 - INFO - URL在黑名单中: 西藏卫视, http://tvbox6.icu/tv/migu.php?id=xzws
+2026-12-07 10:53:45,533 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:53:45,572 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:53:45,649 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:53:45,675 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:53:45,722 - INFO - URL检查完成
+2026-12-07 10:53:45,734 - INFO - 开始检查URL
+2026-12-07 10:53:45,881 - INFO - URL在黑名单中: 海峡卫视, http://hlsbkmgsplive.miguvideo.com/migu/kailu/haixiaws/57/20230724/01.m3u8?msisdn=&Channel_ID=&ContentId=&HlsSubType=&HlsProfileId=&encrypt=
+2026-12-07 10:53:45,882 - INFO - URL在白名单中: 海峡卫视, http://8.138.7.223/tv/hxws.m3u8
+2026-12-07 10:53:45,882 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:53:45,920 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:53:45,997 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:53:46,023 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:53:46,070 - INFO - URL检查完成
+2026-12-07 10:53:46,082 - INFO - 开始检查URL
+2026-12-07 10:53:46,230 - INFO - URL在黑名单中: 兵团卫视, https://migu.188766.xyz/?migutoken=a30c3a7d0e33e403ebf88caf1f7be5e9&id=%E5%85%B5%E5%9B%A2%E5%8D%AB%E8%A7%86&type=yy
+2026-12-07 10:53:46,230 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:53:46,269 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:53:46,346 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:53:46,372 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:53:46,418 - INFO - URL检查完成
+2026-12-07 10:53:46,431 - INFO - 开始检查URL
+2026-12-07 10:53:46,578 - INFO - URL在白名单中: 安多卫视, https://liveout.xntv.tv/a65jur/90p2i1.m3u8?zqinghd
+2026-12-07 10:53:46,578 - INFO - URL在白名单中: 安多卫视, https://liveout.xntv.tv/a65jur/96iln2.m3u8
+2026-12-07 10:53:46,578 - INFO - URL在白名单中: 安多卫视, https://liveout.xntv.tv/a65jur/90p2i1.m3u8?zqing
+2026-12-07 10:53:46,579 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:53:46,617 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:53:46,694 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:53:46,720 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:53:46,766 - INFO - URL检查完成
+2026-12-07 10:53:46,778 - INFO - 开始检查URL
+2026-12-07 10:53:46,924 - INFO - URL在黑名单中: 农林卫视, https://migu.188766.xyz/?migutoken=b30d111cb1949ba27d8adc029e22b764&id=%E4%B8%AD%E5%9B%BD%E5%86%9C%E6%9E%97%E5%8D%AB%E8%A7%86&type=yy
+2026-12-07 10:53:46,925 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:53:46,963 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:53:47,040 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:53:47,067 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:53:47,113 - INFO - URL检查完成
+2026-12-07 10:53:47,126 - INFO - 开始检查URL
+2026-12-07 10:53:47,272 - INFO - URL在黑名单中: 三沙卫视, https://migu.188766.xyz/?migutoken=94d4cba38ba093b91ba52809e0b8eb46&id=hn_ssws&type=sz
+2026-12-07 10:53:47,272 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:53:47,311 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:53:47,387 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:53:47,413 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:53:47,460 - INFO - URL检查完成
+2026-12-07 10:53:47,472 - INFO - 开始检查URL
+2026-12-07 10:53:47,618 - INFO - URL在白名单中: 延边卫视, http://l.cztvcloud.com/channels/lantian/SXxinchang2/720p.m3u8#
+2026-12-07 10:53:47,618 - INFO - URL在白名单中: 延边卫视, http://l.cztvcloud.com/channels/lantian/SXxinchang2/720p.m3u8
+2026-12-07 10:53:47,618 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:53:47,656 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:53:47,732 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:53:47,758 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:53:47,804 - INFO - URL检查完成
+2026-12-07 10:53:47,816 - INFO - 开始检查URL
+2026-12-07 10:53:47,961 - INFO - URL在白名单中: TVBS新闻, https://smt.858.qzz.io/Smart.php?id=tvbs_n
+2026-12-07 10:53:47,961 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:53:47,999 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:53:48,075 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:53:48,101 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:53:48,147 - INFO - URL检查完成
+2026-12-07 10:53:48,159 - INFO - 开始检查URL
+2026-12-07 10:53:48,304 - INFO - URL在黑名单中: TVBSHD, https://tv.iill.top/litv/4gtv-4gtv073
+2026-12-07 10:53:48,304 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:53:48,342 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:53:48,419 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:53:48,446 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:53:48,493 - INFO - URL检查完成
+2026-12-07 10:53:48,505 - INFO - 开始检查URL
+2026-12-07 10:53:48,652 - INFO - URL在白名单中: 中天娱乐, https://smt.858.qzz.io/Smart.php?id=ctient
+2026-12-07 10:53:48,652 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:53:48,690 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:53:48,768 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:53:48,794 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:53:48,840 - INFO - URL检查完成
+2026-12-07 10:53:48,852 - INFO - 开始检查URL
+2026-12-07 10:53:48,997 - INFO - URL在白名单中: 中天新闻, https://smt.858.qzz.io/Smart.php?id=ctinews
+2026-12-07 10:53:48,997 - INFO - URL在白名单中: 中天新闻, http://stream-ali1.csslcloud.net/live/ogVoQHdbfd2ydsH4o82zYFquhPEy4XWeWisjW2fHs4Oew26P63.flv
+2026-12-07 10:53:48,997 - INFO - URL在白名单中: 中天新闻, http://jnzq.ohoyee.com:9080/live/fc.m3u8
+2026-12-07 10:53:48,997 - INFO - URL在白名单中: 中天新闻, http://xtvantsc.xyz/litv_ts.php?id=4gtv-4gtv009
+2026-12-07 10:53:48,997 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:53:49,035 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:53:49,111 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:53:49,136 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:53:49,182 - INFO - URL检查完成
+2026-12-07 10:53:49,194 - INFO - 开始检查URL
+2026-12-07 10:53:49,340 - INFO - URL在白名单中: 中天综合, https://smt.858.qzz.io/Smart.php?id=ctizhonghe
+2026-12-07 10:53:49,340 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:53:49,378 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:53:49,457 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:53:49,483 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:53:49,530 - INFO - URL检查完成
+2026-12-07 10:53:49,542 - INFO - 开始检查URL
+2026-12-07 10:53:49,688 - INFO - URL在白名单中: 中天亚洲, https://smt.858.qzz.io/Smart.php?id=ctiasia_twn
+2026-12-07 10:53:49,688 - INFO - URL在白名单中: 中天亚洲, http://xtvantsc.xyz/litv_ts.php?id=4gtv-4gtv109
+2026-12-07 10:53:49,688 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:53:49,726 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:53:49,803 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:53:49,828 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:53:49,875 - INFO - URL检查完成
+2026-12-07 10:53:49,887 - INFO - 开始检查URL
+2026-12-07 10:53:50,033 - INFO - URL在白名单中: 东森新闻, https://smt.858.qzz.io/Smart.php?id=ettvnews
+2026-12-07 10:53:50,033 - INFO - URL在白名单中: 东森新闻, http://stream-ali1.csslcloud.net/live/IfhEdN30gjBbSbfd2ySSKGFHHl6JFBwhgtYpQxoGIKytCfl1hl.flv
+2026-12-07 10:53:50,033 - INFO - URL在白名单中: 东森新闻, http://xtvantsc.xyz/litv_ts.php?id=4gtv-4gtv152
+2026-12-07 10:53:50,033 - INFO - URL在白名单中: 东森新闻, http://breezy-audrie-zspace-7524863c.koyeb.app/vipsir?token=leifeng&id=4gtv-4gtv152
+2026-12-07 10:53:50,033 - INFO - URL在白名单中: 东森新闻, http://xtvantsc.xyz/Smart.php?id=ettvnews
+2026-12-07 10:53:50,033 - INFO - URL在白名单中: 东森新闻, https://tv.iill.top/litv/4gtv-4gtv152
+2026-12-07 10:53:50,033 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:53:50,073 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:53:50,168 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:53:50,201 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:53:50,298 - INFO - URL检查完成
+2026-12-07 10:53:50,311 - INFO - 开始检查URL
+2026-12-07 10:53:50,463 - INFO - URL在白名单中: 东森戏剧, https://smt.858.qzz.io/Smart.php?id=ettvdrama
+2026-12-07 10:53:50,463 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:53:50,527 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:53:50,661 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:53:50,714 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:53:50,815 - INFO - URL检查完成
+2026-12-07 10:53:50,828 - INFO - 开始检查URL
+2026-12-07 10:53:50,981 - INFO - URL在白名单中: 东森洋片, https://smt.858.qzz.io/Smart.php?id=ettvwestern
+2026-12-07 10:53:50,981 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:53:51,050 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:53:51,199 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:53:51,285 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:53:51,401 - INFO - URL检查完成
+2026-12-07 10:53:51,415 - INFO - 开始检查URL
+2026-12-07 10:53:51,563 - INFO - URL在白名单中: 东森综合, https://smt.858.qzz.io/Smart.php?id=ettvzhonghe
+2026-12-07 10:53:51,564 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:53:51,610 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:53:51,750 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:53:51,779 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:53:51,829 - INFO - URL检查完成
+2026-12-07 10:53:51,842 - INFO - 开始检查URL
+2026-12-07 10:53:51,987 - INFO - URL在白名单中: 东森电影, https://smt.858.qzz.io/Smart.php?id=ettvmovie
+2026-12-07 10:53:51,987 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:53:52,027 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:53:52,105 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:53:52,131 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:53:52,178 - INFO - URL检查完成
+2026-12-07 10:53:52,191 - INFO - 开始检查URL
+2026-12-07 10:53:52,335 - INFO - URL在白名单中: 东森财经新闻, https://tv.iill.top/litv/4gtv-4gtv153
+2026-12-07 10:53:52,336 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:53:52,374 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:53:52,449 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:53:52,475 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:53:52,522 - INFO - URL检查完成
+2026-12-07 10:53:52,533 - INFO - 开始检查URL
+2026-12-07 10:53:52,679 - INFO - URL在白名单中: 三立戏剧台, https://smt.858.qzz.io/Smart.php?id=sanlixiju_twn
+2026-12-07 10:53:52,679 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:53:52,717 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:53:52,794 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:53:52,820 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:53:52,868 - INFO - URL检查完成
+2026-12-07 10:53:52,880 - INFO - 开始检查URL
+2026-12-07 10:53:53,026 - INFO - URL在白名单中: 三立新闻台, https://tv.iill.top/4gtv/229
+2026-12-07 10:53:53,026 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:53:53,065 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:53:53,143 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:53:53,169 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:53:53,217 - INFO - URL检查完成
+2026-12-07 10:53:53,230 - INFO - 开始检查URL
+2026-12-07 10:53:53,376 - INFO - URL在白名单中: 三立综合台, https://smt.858.qzz.io/Smart.php?id=sanlizhonghe
+2026-12-07 10:53:53,376 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:53:53,415 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:53:53,492 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:53:53,518 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:53:53,565 - INFO - URL检查完成
+2026-12-07 10:53:53,577 - INFO - 开始检查URL
+2026-12-07 10:53:53,723 - INFO - URL在白名单中: 台视, https://tv.iill.top/litv/4gtv-4gtv066
+2026-12-07 10:53:53,723 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:53:53,762 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:53:53,841 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:53:53,868 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:53:53,915 - INFO - URL检查完成
+2026-12-07 10:53:53,927 - INFO - 开始检查URL
+2026-12-07 10:53:54,074 - INFO - URL在白名单中: 台视新闻台, https://smt.858.qzz.io/Smart.php?id=ttvnews_twn
+2026-12-07 10:53:54,074 - INFO - URL在白名单中: 台视新闻台, http://stream-ali1.csslcloud.net/live/ofFqVir8hEYxZDb6y677FJxn0xrbfd2yPfOT6XuHngNXajvBUY.flv
+2026-12-07 10:53:54,075 - INFO - URL在白名单中: 台视新闻台, http://xtvantsc.xyz/litv_ts.php?id=4gtv-4gtv051
+2026-12-07 10:53:54,075 - INFO - URL在白名单中: 台视新闻台, http://breezy-audrie-zspace-7524863c.koyeb.app/vipsir?token=leifeng&id=4gtv-4gtv051
+2026-12-07 10:53:54,075 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:53:54,114 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:53:54,192 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:53:54,218 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:53:54,266 - INFO - URL检查完成
+2026-12-07 10:53:54,279 - INFO - 开始检查URL
+2026-12-07 10:53:54,425 - INFO - URL在白名单中: 公视新闻网, https://tv.iill.top/litv/4gtv-4gtv051
+2026-12-07 10:53:54,425 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:53:54,463 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:53:54,541 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:53:54,567 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:53:54,614 - INFO - URL检查完成
+2026-12-07 10:53:54,626 - INFO - 开始检查URL
+2026-12-07 10:53:54,773 - INFO - URL在白名单中: 公视台语台, https://smt.858.qzz.io/Smart.php?id=ctv2_twn
+2026-12-07 10:53:54,773 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:53:54,811 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:53:54,890 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:53:54,916 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:53:54,963 - INFO - URL检查完成
+2026-12-07 10:53:54,975 - INFO - 开始检查URL
+2026-12-07 10:53:55,121 - INFO - URL在白名单中: 民视, http://xtvantsc.xyz/litv_ts.php?id=4gtv-4gtv155
+2026-12-07 10:53:55,121 - INFO - URL在白名单中: 民视, http://breezy-audrie-zspace-7524863c.koyeb.app/vipsir?token=leifeng&id=4gtv-4gtv155
+2026-12-07 10:53:55,121 - INFO - URL在白名单中: 民视, http://stream-ali1.csslcloud.net/live/ERadomiHh4srbiVLuQH0M1KoLqTYrGUZBRAAxPowEwb8JN2Yf0.flv
+2026-12-07 10:53:55,121 - INFO - URL在白名单中: 民视, http://xtvantsc.xyz/litv_ts.php?id=4gtv-4gtv002
+2026-12-07 10:53:55,121 - INFO - URL在白名单中: 民视, http://breezy-audrie-zspace-7524863c.koyeb.app/vipsir?token=leifeng&id=4gtv-4gtv002
+2026-12-07 10:53:55,121 - INFO - URL在白名单中: 民视, https://tv.iill.top/litv/4gtv-4gtv002
+2026-12-07 10:53:55,121 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:53:55,160 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:53:55,238 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:53:55,264 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:53:55,311 - INFO - URL检查完成
+2026-12-07 10:53:55,324 - INFO - 开始检查URL
+2026-12-07 10:53:55,472 - INFO - URL在白名单中: 民视第一台, https://smt.858.qzz.io/Smart.php?id=lunghuajingdian_twn
+2026-12-07 10:53:55,472 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:53:55,511 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:53:55,590 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:53:55,617 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:53:55,666 - INFO - URL检查完成
+2026-12-07 10:53:55,678 - INFO - 开始检查URL
+2026-12-07 10:53:55,825 - INFO - URL在白名单中: 民视新闻台, https://smt.858.qzz.io/Smart.php?id=ftvnew_taiwan
+2026-12-07 10:53:55,826 - INFO - URL在白名单中: 民视新闻台, http://xtvantsc.xyz/litv_ts.php?id=litv-ftv13
+2026-12-07 10:53:55,826 - INFO - URL在白名单中: 民视新闻台, http://stream-ali1.csslcloud.net/live/5CkUiYhpTaUWibfd2yVPulg2rBioJ6XgbbmxF2hWNQyygV2U12.flv
+2026-12-07 10:53:55,826 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:53:55,864 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:53:55,943 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:53:55,969 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:53:56,018 - INFO - URL检查完成
+2026-12-07 10:53:56,030 - INFO - 开始检查URL
+2026-12-07 10:53:56,178 - INFO - URL在白名单中: 民视台湾台, http://breezy-audrie-zspace-7524863c.koyeb.app/vipsir?token=leifeng&id=4gtv-4gtv001
+2026-12-07 10:53:56,178 - INFO - URL在白名单中: 民视台湾台, http://xtvantsc.xyz/litv_ts.php?id=4gtv-4gtv001
+2026-12-07 10:53:56,179 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:53:56,218 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:53:56,297 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:53:56,323 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:53:56,373 - INFO - URL检查完成
+2026-12-07 10:53:56,386 - INFO - 开始检查URL
+2026-12-07 10:53:56,533 - INFO - URL在白名单中: 中视, https://tv.iill.top/litv/4gtv-4gtv040
+2026-12-07 10:53:56,533 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:53:56,572 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:53:56,653 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:53:56,679 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:53:56,727 - INFO - URL检查完成
+2026-12-07 10:53:56,740 - INFO - 开始检查URL
+2026-12-07 10:53:56,887 - INFO - URL在白名单中: 中视新闻台, https://smt.858.qzz.io/Smart.php?id=zhongshinews_twn
+2026-12-07 10:53:56,887 - INFO - URL在白名单中: 中视新闻台, http://stream-ali1.csslcloud.net/live/hNsy4N2Ykbfd2ywCSlOqFQ1aSenAhZLYUenP1IoaAltR3IXYOp.flv
+2026-12-07 10:53:56,888 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:53:56,926 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:53:57,005 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:53:57,031 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:53:57,079 - INFO - URL检查完成
+2026-12-07 10:53:57,091 - INFO - 开始检查URL
+2026-12-07 10:53:57,238 - INFO - URL在白名单中: 中视经典台, https://smt.858.qzz.io/Smart.php?id=zhongshi_twn
+2026-12-07 10:53:57,238 - INFO - URL在白名单中: 中视经典台, https://tv.iill.top/litv/4gtv-4gtv080
+2026-12-07 10:53:57,238 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:53:57,277 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:53:57,355 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:53:57,381 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:53:57,430 - INFO - URL检查完成
+2026-12-07 10:53:57,442 - INFO - 开始检查URL
+2026-12-07 10:53:57,591 - INFO - URL在白名单中: 八大戏剧, https://smt.858.qzz.io/Smart.php?id=badadrama
+2026-12-07 10:53:57,591 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:53:57,630 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:53:57,710 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:53:57,736 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:53:57,786 - INFO - URL检查完成
+2026-12-07 10:53:57,798 - INFO - 开始检查URL
+2026-12-07 10:53:57,945 - INFO - URL在白名单中: 八大第一, https://smt.858.qzz.io/Smart.php?id=badafirst
+2026-12-07 10:53:57,946 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:53:57,985 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:53:58,065 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:53:58,092 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:53:58,140 - INFO - URL检查完成
+2026-12-07 10:53:58,153 - INFO - 开始检查URL
+2026-12-07 10:53:58,300 - INFO - URL在白名单中: 八大综合, https://smt.858.qzz.io/Smart.php?id=badazhonghe
+2026-12-07 10:53:58,300 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:53:58,339 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:53:58,419 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:53:58,446 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:53:58,494 - INFO - URL检查完成
+2026-12-07 10:53:58,506 - INFO - 开始检查URL
+2026-12-07 10:53:58,653 - INFO - URL在白名单中: 八大精彩, https://tv.iill.top/litv/4gtv-4gtv034
+2026-12-07 10:53:58,653 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:53:58,692 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:53:58,770 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:53:58,797 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:53:58,845 - INFO - URL检查完成
+2026-12-07 10:53:58,857 - INFO - 开始检查URL
+2026-12-07 10:53:59,004 - INFO - URL在白名单中: 寰宇新闻, https://smt.858.qzz.io/Smart.php?id=huanyuxinwen_twn
+2026-12-07 10:53:59,004 - INFO - URL在白名单中: 寰宇新闻, http://stream-ali1.csslcloud.net/live/3cDvCNnbfd2yBiEhqihpaWdiHXNv7HnTEMRGcac8hxFeC1F9j6.flv
+2026-12-07 10:53:59,004 - INFO - URL在白名单中: 寰宇新闻, http://breezy-audrie-zspace-7524863c.koyeb.app/vipsir?token=leifeng&id=litv-longturn14
+2026-12-07 10:53:59,004 - INFO - URL在白名单中: 寰宇新闻, http://222.128.55.152:9080/live/hy.m3u8
+2026-12-07 10:53:59,004 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:53:59,043 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:53:59,123 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:53:59,149 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:53:59,200 - INFO - URL检查完成
+2026-12-07 10:53:59,213 - INFO - 开始检查URL
+2026-12-07 10:53:59,362 - INFO - URL在白名单中: 寰宇财经, https://smt.858.qzz.io/Smart.php?id=huanyutaiwan_twn
+2026-12-07 10:53:59,362 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:53:59,402 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:53:59,484 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:53:59,511 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:53:59,561 - INFO - URL检查完成
+2026-12-07 10:53:59,574 - INFO - 开始检查URL
+2026-12-07 10:53:59,721 - INFO - URL在白名单中: 华视, https://tv.iill.top/litv/4gtv-4gtv041
+2026-12-07 10:53:59,721 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:53:59,760 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:53:59,842 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:53:59,869 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:53:59,917 - INFO - URL检查完成
+2026-12-07 10:53:59,929 - INFO - 开始检查URL
+2026-12-07 10:54:00,076 - INFO - URL在白名单中: 华视新闻, http://xtvantsc.xyz/litv_ts.php?id=4gtv-4gtv052
+2026-12-07 10:54:00,076 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:54:00,115 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:54:00,195 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:54:00,221 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:54:00,271 - INFO - URL检查完成
+2026-12-07 10:54:00,283 - INFO - 开始检查URL
+2026-12-07 10:54:00,430 - INFO - URL在白名单中: 年代新闻, https://smt.858.qzz.io/Smart.php?id=niandainews_twn
+2026-12-07 10:54:00,430 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:54:00,469 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:54:00,550 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:54:00,576 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:54:00,626 - INFO - URL检查完成
+2026-12-07 10:54:00,638 - INFO - 开始检查URL
+2026-12-07 10:54:00,787 - INFO - URL在白名单中: 非凡新闻, https://smt.858.qzz.io/Smart.php?id=feifannews_twn
+2026-12-07 10:54:00,787 - INFO - URL在白名单中: 非凡新闻, http://xtvantsc.xyz/litv_ts.php?id=4gtv-4gtv010
+2026-12-07 10:54:00,787 - INFO - URL在白名单中: 非凡新闻, http://breezy-audrie-zspace-7524863c.koyeb.app/vipsir?token=leifeng&id=4gtv-4gtv010
+2026-12-07 10:54:00,787 - INFO - URL在白名单中: 非凡新闻, http://stream-ali1.csslcloud.net/live/7J22AJV6h8f24jkmoa5ahSzuCYjE5fVpCYYMEt9bfd2yHn4XG7.flv
+2026-12-07 10:54:00,787 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:54:00,828 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:54:00,907 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:54:00,933 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:54:00,984 - INFO - URL检查完成
+2026-12-07 10:54:00,996 - INFO - 开始检查URL
+2026-12-07 10:54:01,143 - INFO - URL在白名单中: 大爱电视, https://tv.iill.top/4gtv/209
+2026-12-07 10:54:01,144 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:54:01,183 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:54:01,262 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:54:01,289 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:54:01,338 - INFO - URL检查完成
+2026-12-07 10:54:01,351 - INFO - 开始检查URL
+2026-12-07 10:54:01,498 - INFO - URL在白名单中: 人间卫视, https://tv.iill.top/4gtv/210
+2026-12-07 10:54:01,498 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:54:01,537 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:54:01,617 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:54:01,643 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:54:01,692 - INFO - URL检查完成
+2026-12-07 10:54:01,704 - INFO - 开始检查URL
+2026-12-07 10:54:01,853 - INFO - URL在白名单中: 纬来综合, https://smt.858.qzz.io/Smart.php?id=videolandzonghe
+2026-12-07 10:54:01,853 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:54:01,891 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:54:01,972 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:54:01,998 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:54:02,047 - INFO - URL检查完成
+2026-12-07 10:54:02,059 - INFO - 开始检查URL
+2026-12-07 10:54:02,208 - INFO - URL在白名单中: 纬来电影, https://smt.858.qzz.io/Smart.php?id=videolandmovie
+2026-12-07 10:54:02,208 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:54:02,247 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:54:02,325 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:54:02,352 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:54:02,400 - INFO - URL检查完成
+2026-12-07 10:54:02,412 - INFO - 开始检查URL
+2026-12-07 10:54:02,560 - INFO - URL在白名单中: 纬来日本, https://smt.858.qzz.io/Smart.php?id=videolandjapan
+2026-12-07 10:54:02,561 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:54:02,599 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:54:02,681 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:54:02,707 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:54:02,756 - INFO - URL检查完成
+2026-12-07 10:54:02,768 - INFO - 开始检查URL
+2026-12-07 10:54:02,916 - INFO - URL在白名单中: 纬来体育, https://smt.858.qzz.io/Smart.php?id=videolandsport
+2026-12-07 10:54:02,916 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:54:02,955 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:54:03,035 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:54:03,061 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:54:03,109 - INFO - URL检查完成
+2026-12-07 10:54:03,121 - INFO - 开始检查URL
+2026-12-07 10:54:03,269 - INFO - URL在白名单中: 靖天日本台, https://tv.iill.top/litv/4gtv-4gtv047
+2026-12-07 10:54:03,269 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:54:03,308 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:54:03,386 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:54:03,412 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:54:03,461 - INFO - URL检查完成
+2026-12-07 10:54:03,474 - INFO - 开始检查URL
+2026-12-07 10:54:03,621 - INFO - URL在白名单中: 靖天卡通台, https://tv.iill.top/litv/4gtv-4gtv044
+2026-12-07 10:54:03,622 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:54:03,661 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:54:03,741 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:54:03,767 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:54:03,816 - INFO - URL检查完成
+2026-12-07 10:54:03,829 - INFO - 开始检查URL
+2026-12-07 10:54:03,978 - INFO - URL在白名单中: 靖洋卡通 Nice Bingo, https://tv.iill.top/litv/4gtv-4gtv057
+2026-12-07 10:54:03,978 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:54:04,018 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:54:04,099 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:54:04,126 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:54:04,174 - INFO - URL检查完成
+2026-12-07 10:54:04,186 - INFO - 开始检查URL
+2026-12-07 10:54:04,335 - INFO - URL在白名单中: 龙华偶像, https://tv.iill.top/litv/litv-longturn12
+2026-12-07 10:54:04,335 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:54:04,374 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:54:04,455 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:54:04,481 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:54:04,530 - INFO - URL检查完成
+2026-12-07 10:54:04,543 - INFO - 开始检查URL
+2026-12-07 10:54:04,691 - INFO - URL在白名单中: 龙华戏剧, https://tv.iill.top/litv/litv-longturn18
+2026-12-07 10:54:04,691 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:54:04,730 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:54:04,809 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:54:04,836 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:54:04,884 - INFO - URL检查完成
+2026-12-07 10:54:04,897 - INFO - 开始检查URL
+2026-12-07 10:54:05,045 - INFO - URL在白名单中: 龙华经典, https://tv.iill.top/litv/litv-longturn21
+2026-12-07 10:54:05,045 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:54:05,085 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:54:05,165 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:54:05,192 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:54:05,241 - INFO - URL检查完成
+2026-12-07 10:54:05,253 - INFO - 开始检查URL
+2026-12-07 10:54:05,399 - INFO - URL在白名单中: 龙华电影, https://tv.iill.top/litv/litv-longturn03
+2026-12-07 10:54:05,399 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:54:05,438 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:54:05,515 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:54:05,541 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:54:05,588 - INFO - URL检查完成
+2026-12-07 10:54:05,600 - INFO - 开始检查URL
+2026-12-07 10:54:05,747 - INFO - URL在白名单中: 龙华日韩, https://tv.iill.top/litv/litv-longturn11
+2026-12-07 10:54:05,747 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:54:05,786 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:54:05,866 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:54:05,893 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:54:05,941 - INFO - URL检查完成
+2026-12-07 10:54:05,954 - INFO - 开始检查URL
+2026-12-07 10:54:06,102 - INFO - URL在白名单中: 龙华卡通, https://tv.iill.top/litv/litv-longturn01
+2026-12-07 10:54:06,102 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:54:06,142 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:54:06,221 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:54:06,247 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:54:06,295 - INFO - URL检查完成
+2026-12-07 10:54:06,308 - INFO - 开始检查URL
+2026-12-07 10:54:06,454 - INFO - URL在白名单中: 探索亚洲, https://smt.858.qzz.io/Smart.php?id=discoverytwn_twn
+2026-12-07 10:54:06,455 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:54:06,493 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:54:06,570 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:54:06,596 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:54:06,644 - INFO - URL检查完成
+2026-12-07 10:54:06,656 - INFO - 开始检查URL
+2026-12-07 10:54:06,802 - INFO - URL在白名单中: 博斯网球, https://tv.iill.top/litv/litv-longturn09
+2026-12-07 10:54:06,802 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:54:06,841 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:54:06,918 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:54:06,944 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:54:06,992 - INFO - URL检查完成
+2026-12-07 10:54:07,004 - INFO - 开始检查URL
+2026-12-07 10:54:07,150 - INFO - URL在黑名单中: 博斯高球一, https://tv.iill.top/litv/litv-longturn05
+2026-12-07 10:54:07,150 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:54:07,189 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:54:07,266 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:54:07,292 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:54:07,345 - INFO - URL检查完成
+2026-12-07 10:54:07,357 - INFO - 开始检查URL
+2026-12-07 10:54:07,503 - INFO - URL在白名单中: 美亚电影, https://smt.858.qzz.io/Smart.php?id=meiyamovie_twn
+2026-12-07 10:54:07,503 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:54:07,541 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:54:07,619 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:54:07,645 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:54:07,693 - INFO - URL检查完成
+2026-12-07 10:54:07,705 - INFO - 开始检查URL
+2026-12-07 10:54:07,853 - INFO - URL在黑名单中: MTV Live, https://tv.iill.top/4gtv/213
+2026-12-07 10:54:07,853 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:54:07,892 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:54:07,970 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:54:07,996 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:54:08,044 - INFO - URL检查完成
+2026-12-07 10:54:08,056 - INFO - 开始检查URL
+2026-12-07 10:54:08,201 - INFO - URL在白名单中: GINX Esports TV, https://tv.iill.top/litv/4gtv-4gtv053
+2026-12-07 10:54:08,201 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:54:08,239 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:54:08,316 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:54:08,342 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:54:08,389 - INFO - URL检查完成
+2026-12-07 10:54:08,402 - INFO - 开始检查URL
+2026-12-07 10:54:08,547 - INFO - URL在白名单中: 时尚运动X, https://tv.iill.top/4gtv/277
+2026-12-07 10:54:08,547 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:54:08,585 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:54:08,663 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:54:08,689 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:54:08,737 - INFO - URL检查完成
+2026-12-07 10:54:08,750 - INFO - 开始检查URL
+2026-12-07 10:54:08,894 - INFO - URL在黑名单中: AMC最爱电影, https://tv.iill.top/litv/4gtv-4gtv017
+2026-12-07 10:54:08,894 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:54:08,932 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:54:09,009 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:54:09,034 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:54:09,081 - INFO - URL检查完成
+2026-12-07 10:54:09,093 - INFO - 开始检查URL
+2026-12-07 10:54:09,237 - INFO - URL在白名单中: 凤凰卫视中文台, http://43.152.143.193:80/1.v.smtcdns.net/tvlive.fengshows.cn/live/0701pcc72.flv
+2026-12-07 10:54:09,237 - INFO - URL在黑名单中: 凤凰卫视中文台, https://migu.188766.xyz/?migutoken=dafea9a89f8759bcd04edfafc63b435d&id=fhzw&pp=1
+2026-12-07 10:54:09,238 - INFO - URL在黑名单中: 凤凰卫视中文台, https://migu.188766.xyz/?migutoken=bf161ac290d85d4778ebc36e83daeb42&id=phoenixtv_hd&type=dy
+2026-12-07 10:54:09,238 - INFO - URL在黑名单中: 凤凰卫视中文台, https://mgev.188766.xyz/?migutoken=3267cd6151f58a4919b93c0e63f69337&id=fhzw&pp=1
+2026-12-07 10:54:09,238 - INFO - URL在黑名单中: 凤凰卫视中文台, https://migu.188766.xyz/?migutoken=866341f35ab82e48dea654d12b6e5881&id=hk_fhzw&type=dy
+2026-12-07 10:54:09,238 - INFO - URL在白名单中: 凤凰卫视中文台, http://218.104.239.114:9901/tsfile/live/1013_1.m3u8
+2026-12-07 10:54:09,238 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:54:09,275 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:54:09,351 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:54:09,377 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:54:09,424 - INFO - URL检查完成
+2026-12-07 10:54:09,436 - INFO - 开始检查URL
+2026-12-07 10:54:09,580 - INFO - URL在白名单中: 凤凰卫视资讯台, http://43.152.143.193:80/1.v.smtcdns.net/tvlive.fengshows.cn/live/0701pin72.flv
+2026-12-07 10:54:09,581 - INFO - URL在黑名单中: 凤凰卫视资讯台, https://migu.188766.xyz/?migutoken=9b308c31f6f659e7ee7bc6bb4b3cfff9&id=fhzx&pp=1
+2026-12-07 10:54:09,581 - INFO - URL在黑名单中: 凤凰卫视资讯台, https://migu.188766.xyz/?migutoken=5a850debc67f6090a63d625e8a4b9764&id=phoenixinfo_hd&type=dy
+2026-12-07 10:54:09,581 - INFO - URL在黑名单中: 凤凰卫视资讯台, https://mgev.188766.xyz/?migutoken=85fccb710060e734ed36c45940532bff&id=fhzx&pp=1
+2026-12-07 10:54:09,581 - INFO - URL在黑名单中: 凤凰卫视资讯台, https://migu.188766.xyz/?migutoken=902dd46104f7da4e91108d392b281213&id=hk_fhzx&type=dy
+2026-12-07 10:54:09,581 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:54:09,619 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:54:09,696 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:54:09,722 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:54:09,770 - INFO - URL检查完成
+2026-12-07 10:54:09,782 - INFO - 开始检查URL
+2026-12-07 10:54:09,929 - INFO - URL在白名单中: 凤凰卫视香港台, http://43.152.143.193:80/1.v.smtcdns.net/tvlive.fengshows.cn/live/0701phk72.flv
+2026-12-07 10:54:09,929 - INFO - URL在黑名单中: 凤凰卫视香港台, https://migu.188766.xyz/?migutoken=407dc0f7365332e4297cc4be4e80ab8b&id=fhhk&pp=1
+2026-12-07 10:54:09,929 - INFO - URL在黑名单中: 凤凰卫视香港台, https://migu.188766.xyz/?migutoken=8ea86101844c05d6675be46a790325aa&id=hkphoenix_twn&type=dy
+2026-12-07 10:54:09,929 - INFO - URL在黑名单中: 凤凰卫视香港台, https://mgev.188766.xyz/?migutoken=0c151f885334200f0142117a9e167f8c&id=fhhk&pp=1
+2026-12-07 10:54:09,929 - INFO - URL在黑名单中: 凤凰卫视香港台, https://migu.188766.xyz/?migutoken=d88da94088e229852fad7e3b27e37c04&id=hk_fhhk&type=dy
+2026-12-07 10:54:09,929 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:54:09,968 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:54:10,049 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:54:10,075 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:54:10,123 - INFO - URL检查完成
+2026-12-07 10:54:10,135 - INFO - 开始检查URL
+2026-12-07 10:54:10,281 - INFO - URL在黑名单中: 翡翠台, https://migu.188766.xyz/?migutoken=6ff40ca6e9a458a448fdb09a33919405&id=%E7%BF%A1%E7%BF%A0%E5%8F%B0&pp=1
+2026-12-07 10:54:10,281 - INFO - URL在黑名单中: 翡翠台, https://migu.188766.xyz/?migutoken=af18bef2634b43fa854485eefdd5a91d&id=jade_twn&type=dy
+2026-12-07 10:54:10,281 - INFO - URL在黑名单中: 翡翠台, https://migu.188766.xyz/?migutoken=04145df78ef83eef5b830ef166351e04&id=hk_fct&type=dy
+2026-12-07 10:54:10,281 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:54:10,319 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:54:10,397 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:54:10,423 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:54:10,471 - INFO - URL检查完成
+2026-12-07 10:54:10,484 - INFO - 开始检查URL
+2026-12-07 10:54:10,630 - INFO - URL在黑名单中: TVB明珠台, https://migu.188766.xyz/?migutoken=2cd4c549faf4bb0b9d50f4547a25aa13&id=pearl_twn&type=dy
+2026-12-07 10:54:10,630 - INFO - URL在黑名单中: TVB明珠台, https://migu.188766.xyz/?migutoken=bc0f802ab684ad9377fe77a79c51de79&id=hk_mzt&type=dy
+2026-12-07 10:54:10,630 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:54:10,669 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:54:10,749 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:54:10,774 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:54:10,822 - INFO - URL检查完成
+2026-12-07 10:54:10,835 - INFO - 开始检查URL
+2026-12-07 10:54:10,981 - INFO - URL在黑名单中: TVB星河, https://migu.188766.xyz/?migutoken=fa5509d3453723e42e49f4187e199f7c&id=hk_tvbxh&type=dy
+2026-12-07 10:54:10,982 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:54:11,021 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:54:11,100 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:54:11,126 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:54:11,175 - INFO - URL检查完成
+2026-12-07 10:54:11,187 - INFO - 开始检查URL
+2026-12-07 10:54:11,335 - INFO - URL在白名单中: TVB功夫台, https://lb-mvtv-live.v2h-cdn.com/redirect/asia_action1/1asia_action.stream?type=m3u8
+2026-12-07 10:54:11,335 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:54:11,374 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:54:11,453 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:54:11,479 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:54:11,528 - INFO - URL检查完成
+2026-12-07 10:54:11,540 - INFO - 开始检查URL
+2026-12-07 10:54:11,685 - INFO - URL在白名单中: RTHK33, https://rthktv33-live.akamaized.net/hls/live/2101641/RTHKTV33/stream05/streamPlaylist.m3u8
+2026-12-07 10:54:11,686 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:54:11,723 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:54:11,799 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:54:11,825 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:54:11,872 - INFO - URL检查完成
+2026-12-07 10:54:11,883 - INFO - 开始检查URL
+2026-12-07 10:54:12,029 - INFO - URL在白名单中: RTHK34, https://rthktv34-live.akamaized.net/hls/live/2101642/RTHKTV34/stream05/streamPlaylist.m3u8
+2026-12-07 10:54:12,029 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:54:12,067 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:54:12,144 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:54:12,170 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:54:12,218 - INFO - URL检查完成
+2026-12-07 10:54:12,230 - INFO - 开始检查URL
+2026-12-07 10:54:12,374 - INFO - URL在白名单中: RTHK35, https://rthktv35-live.akamaized.net/hls/live/2101643/RTHKTV35/stream05/streamPlaylist.m3u8
+2026-12-07 10:54:12,374 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:54:12,412 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:54:12,489 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:54:12,515 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:54:12,562 - INFO - URL检查完成
+2026-12-07 10:54:12,573 - INFO - 开始检查URL
+2026-12-07 10:54:12,719 - INFO - URL在黑名单中: HOY77, https://migu.188766.xyz/?migutoken=9cd32ab08eaf1f9ab6155d8342a6c0b3&id=hk_hoy&type=dy
+2026-12-07 10:54:12,720 - INFO - 去重文件: blacklist.txt
+2026-12-07 10:54:12,758 - INFO - 去重文件: whitelist.txt
+2026-12-07 10:54:12,835 - INFO - 删除空行: blacklist.txt
+2026-12-07 10:54:12,861 - INFO - 删除空行: whitelist.txt
+2026-12-07 10:54:12,908 - INFO - URL检查完成
+2026-12-07 10:54:12,920 - INFO - 频道URL更新完成
+2026-12-07 10:54:12,920 - INFO - 更新M3U和TXT文件完成
